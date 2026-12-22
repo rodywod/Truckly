@@ -1,0 +1,50 @@
+[
+ {
+  "naam": "Culikaravaan",
+  "gemeente": "Middelburg",
+  "plaats": "Middelburg",
+  "begin": "2027-08-11",
+  "eind": "2027-08-14",
+  "soort": "Foodfestival",
+  "kans": 3,
+  "bron": "https://culikaravaan.nl/"
+ },
+ {
+  "naam": "Koningsdag Medemblik",
+  "gemeente": "Medemblik",
+  "plaats": "Medemblik",
+  "begin": "2027-04-27",
+  "status": "verleend",
+  "gepubliceerd": "2026-12-18",
+  "bron": "https://onswestfriesland.nl/2026/gemeente-medemblik/evenementenvergunning-verleend-voor-koningsdag-medemblik-in-nieuwstraat-en-kaasmarkt/"
+ },
+ {
+  "naam": "Smaak aan de Kade",
+  "gemeente": "Zutphen",
+  "plaats": "Zutphen",
+  "begin": "2026-06-12",
+  "eind": "2026-06-14",
+  "soort": "Foodfestival",
+  "kans": 3,
+  "bron": "https://www.contactzutphen.nl/nieuws/cultuur/550614/gratis-foodtruckfestival-met-streetfood-livemuziek-en-kindera"
+ },
+ {
+  "naam": "Family Obstacle Run",
+  "gemeente": "Land van Cuijk",
+  "plaats": "Vierlingsbeek",
+  "begin": "2027-06-20",
+  "status": "verleend",
+  "gepubliceerd": "2026-12-15",
+  "bron": "https://www.gemeentelandvancuijk.nl/bekendmakingen"
+ },
+ {
+  "naam": "Damestoernooi Wilbertoord",
+  "gemeente": "Land van Cuijk",
+  "plaats": "Wilbertoord",
+  "begin": "2027-06-18",
+  "eind": "2027-06-20",
+  "status": "verleend",
+  "gepubliceerd": "2026-11-16",
+  "bron": "https://www.gemeentelandvancuijk.nl/bekendmakingen"
+ }
+]
