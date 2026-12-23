@@ -21,14 +21,41 @@ MND.update(jan=1, feb=2, mrt=3, apr=4, jun=6, jul=7, aug=8, sep=9, sept=9, okt=1
 PLAATSEN = json.loads((MAP / 'plaatsen.json').read_text('utf-8'))
 PK = {k.lower(): v for k, v in PLAATSEN.items()}
 # Gemeenten die niet naar een plaats heten, met een centrale plaats voor de afstand.
-GEMEENTE = {'Aa en Hunze': 'Gieten', 'Alphen-Chaam': 'Chaam', 'Altena': 'Almkerk', 'Ameland': 'Nes', 'Beekdaelen': 'Schinveld', 'Berg en Dal': 'Groesbeek', 'Bernheze': 'Heesch', 'BghU': 'Utrecht', 'Bodegraven-Reeuwijk': 'Bodegraven', 'Borger-Odoorn': 'Borger', 'Bronckhorst': 'Hengelo', 'Capelle aan den IJssel': 'Capelle aan den IJssel', 'Dantumadiel': 'Damwâld', 'De Bilt': 'Bilthoven', 'De Fryske Marren': 'Joure', 'De Ronde Venen': 'Mijdrecht', 'De Wolden': 'Zuidwolde', 'Den Bosch': "'s-Hertogenbosch", 'Dijk en Waard': 'Heerhugowaard', 'Dinkelland': 'Denekamp', 'Drechterland': 'Hoogkarspel', 'Echt-Susteren': 'Echt', 'Eemsdelta': 'Delfzijl', 'Eijsden-Margraten': 'Eijsden', 'Geldrop-Mierlo': 'Geldrop', 'Gemert-Bakel': 'Gemert', 'Gilze en Rijen': 'Rijen', 'Goeree-Overflakkee': 'Middelharnis', 'Gooise Meren': 'Bussum', 'Gulpen-Wittem': 'Gulpen', 'Haarlemmermeer': 'Hoofddorp', 'Halderberge': 'Oudenbosch', 'Heeze-Leende': 'Heeze', 'Het Hogeland': 'Winsum', 'Hoeksche Waard': 'Oud-Beijerland', 'Hof van Twente': 'Goor', 'Hollands Kroon': 'Wieringerwerf', 'Horst aan de Maas': 'Horst', 'Hulst': 'Hulst', 'Kaag en Braassem': 'Roelofarendsveen', 'Krimpenerwaard': 'Schoonhoven', 'Laarbeek': 'Beek en Donk', 'Land van Cuijk': 'Cuijk', 'Lansingerland': 'Bergschenhoek', 'Leidschendam-Voorburg': 'Voorburg', 'Leudal': 'Heythuysen', 'Loon op Zand': 'Kaatsheuvel', 'Maasdriel': 'Kerkdriel', 'Maasgouw': 'Maasbracht', 'Maashorst': 'Uden', 'Medemblik': 'Medemblik', 'Meierijstad': 'Veghel', 'Midden-Delfland': 'Schipluiden', 'Midden-Drenthe': 'Beilen', 'Midden-Groningen': 'Hoogezand', 'Moerdijk': 'Zevenbergen', 'Molenlanden': 'Hoornaar', 'Neder-Betuwe': 'Opheusden', 'Nissewaard': 'Spijkenisse', 'Noardeast-Fryslân': 'Dokkum', 'Noord-Beveland': 'Kortgene', 'Noordenveld': 'Roden', 'Nuenen, Gerwen en Nederwetten': 'Nuenen', 'Oldambt': 'Winschoten', 'Oost Gelre': 'Lichtenvoorde', 'Ooststellingwerf': 'Oosterwolde', 'Opsterland': 'Gorredijk', 'Oude IJsselstreek': 'Terborg', 'Overbetuwe': 'Elst', 'Peel en Maas': 'Panningen', 'Pekela': 'Oude Pekela', 'Pijnacker-Nootdorp': 'Pijnacker', 'Reimerswaal': 'Yerseke', 'Reusel-De Mierden': 'Reusel', 'Rozendaal': 'Velp', 'Rijssen-Holten': 'Rijssen', 'Schouwen-Duiveland': 'Zierikzee', 'Sittard-Geleen': 'Sittard', 'Sluis': 'Oostburg', 'Smallingerland': 'Drachten', 'Son en Breugel': 'Son', 'Stede Broec': 'Bovenkarspel', 'Steenwijkerland': 'Steenwijk', 'Stichtse Vecht': 'Maarssen', 'Súdwest-Fryslân': 'Sneek', 'Texel': 'Den Burg', 'Tholen': 'Tholen', 'Twenterand': 'Vroomshoop', 'Tynaarlo': 'Vries', 'Tytsjerksteradiel': 'Burgum', 'Utrechtse Heuvelrug': 'Doorn', 'Valkenburg aan de Geul': 'Valkenburg', 'Velsen': 'IJmuiden', 'Vijfheerenlanden': 'Vianen', 'Voorne aan Zee': 'Hellevoetsluis', 'Waadhoeke': 'Franeker', 'Waterland': 'Monnickendam', 'West Betuwe': 'Geldermalsen', 'West Maas en Waal': 'Beneden-Leeuwen', 'Westerkwartier': 'Leek', 'Westerveld': 'Diever', 'Westerwolde': 'Ter Apel', 'Westland': 'Naaldwijk', 'Weststellingwerf': 'Wolvega', 'Wijdemeren': 'Loosdrecht', 'Zaanstad': 'Zaandam', 'Zuidplas': 'Zevenhuizen'}
+GEMEENTE = {'Aa en Hunze': 'Gieten', 'Alphen-Chaam': 'Chaam', 'Altena': 'Almkerk', 'Ameland': 'Nes', 'Beekdaelen': 'Schinveld', 'Berg en Dal': 'Groesbeek', 'Bernheze': 'Heesch', 'BghU': 'Utrecht', 'Bodegraven-Reeuwijk': 'Bodegraven', 'Borger-Odoorn': 'Borger', 'Bronckhorst': 'Hengelo', 'Capelle aan den IJssel': 'Capelle aan den IJssel', 'Dantumadiel': 'Damwâld', 'De Bilt': 'Bilthoven', 'De Fryske Marren': 'Joure', 'De Ronde Venen': 'Mijdrecht', 'De Wolden': 'Zuidwolde', 'Den Bosch': "'s-Hertogenbosch", 'Dijk en Waard': 'Heerhugowaard', 'Dinkelland': 'Denekamp', 'Drechterland': 'Venhuizen', 'Echt-Susteren': 'Echt', 'Eemsdelta': 'Delfzijl', 'Eijsden-Margraten': 'Eijsden', 'Geldrop-Mierlo': 'Geldrop', 'Gemert-Bakel': 'Gemert', 'Gilze en Rijen': 'Rijen', 'Goeree-Overflakkee': 'Middelharnis', 'Gooise Meren': 'Bussum', 'Gulpen-Wittem': 'Gulpen', 'Haarlemmermeer': 'Hoofddorp', 'Halderberge': 'Oudenbosch', 'Heeze-Leende': 'Heeze', 'Het Hogeland': 'Winsum', 'Hoeksche Waard': 'Oud-Beijerland', 'Hof van Twente': 'Goor', 'Almere': 'Almere Stad', 'Katwijk': 'Katwijk aan Zee', 'Zoeterwoude': 'Zoeterwoude-Dorp', 'Borsele': 'Goes', 'Achtkarspelen': 'Surhuisterveen', 'Terschelling': 'West-Terschelling', 'Noordoostpolder': 'Emmeloord', 'Montferland': 'Didam', 'Landgraaf': 'Ubach over Worms', 'Lingewaard': 'Bemmel', 'Berkelland': 'Eibergen', 'Zwartewaterland': 'Hasselt', 'Vlieland': 'Oost-Vlieland', 'Bergen (L)': 'Nieuw-Bergen', 'Bergen (NH)': 'Bergen', 'Roerdalen': 'Sint Odiliënberg', 'Hollands Kroon': 'Wieringerwerf', 'Horst aan de Maas': 'Horst', 'Hulst': 'Hulst', 'Kaag en Braassem': 'Roelofarendsveen', 'Krimpenerwaard': 'Schoonhoven', 'Laarbeek': 'Beek en Donk', 'Land van Cuijk': 'Cuijk', 'Lansingerland': 'Bergschenhoek', 'Leidschendam-Voorburg': 'Voorburg', 'Leudal': 'Heythuysen', 'Loon op Zand': 'Loon op Zand', 'Maasdriel': 'Kerkdriel', 'Maasgouw': 'Maasbracht', 'Maashorst': 'Uden', 'Medemblik': 'Medemblik', 'Meierijstad': 'Veghel', 'Midden-Delfland': 'Schipluiden', 'Midden-Drenthe': 'Beilen', 'Midden-Groningen': 'Hoogezand', 'Moerdijk': 'Zevenbergen', 'Molenlanden': 'Hoornaar', 'Neder-Betuwe': 'Opheusden', 'Nissewaard': 'Spijkenisse', 'Noardeast-Fryslân': 'Dokkum', 'Noord-Beveland': 'Wissenkerke', 'Noordenveld': 'Roden', 'Nuenen, Gerwen en Nederwetten': 'Nuenen', 'Oldambt': 'Winschoten', 'Oost Gelre': 'Lichtenvoorde', 'Ooststellingwerf': 'Oosterwolde', 'Opsterland': 'Gorredijk', 'Oude IJsselstreek': 'Terborg', 'Overbetuwe': 'Elst', 'Peel en Maas': 'Panningen', 'Pekela': 'Oude Pekela', 'Pijnacker-Nootdorp': 'Pijnacker', 'Reimerswaal': 'Yerseke', 'Reusel-De Mierden': 'Reusel', 'Rozendaal': 'Velp', 'Rijssen-Holten': 'Rijssen', 'Schouwen-Duiveland': 'Zierikzee', 'Sittard-Geleen': 'Sittard', 'Sluis': 'Oostburg', 'Smallingerland': 'Drachten', 'Son en Breugel': 'Son', 'Stede Broec': 'Enkhuizen', 'Steenwijkerland': 'Steenwijk', 'Stichtse Vecht': 'Maarssen', 'Súdwest-Fryslân': 'Sneek', 'Texel': 'Den Burg', 'Tholen': 'Tholen', 'Twenterand': 'Vroomshoop', 'Tynaarlo': 'Vries', 'Tytsjerksteradiel': 'Burgum', 'Utrechtse Heuvelrug': 'Doorn', 'Valkenburg aan de Geul': 'Valkenburg', 'Velsen': 'IJmuiden', 'Vijfheerenlanden': 'Vianen', 'Voorne aan Zee': 'Hellevoetsluis', 'Waadhoeke': 'Franeker', 'Waterland': 'Monnickendam', 'West Betuwe': 'Geldermalsen', 'West Maas en Waal': 'Beneden-Leeuwen', 'Westerkwartier': 'Leek', 'Westerveld': 'Diever', 'Westerwolde': 'Ter Apel', 'Westland': 'Naaldwijk', 'Weststellingwerf': 'Wolvega', 'Wijdemeren': 'Loosdrecht', 'Zaanstad': 'Zaandam', 'Zuidplas': 'Zevenhuizen'}
 
 # Volgorde telt: de eerste die past, wint. Kans 3 = eten centraal, 2 = publiek dat eet, 1 = kleinere kans.
-SOORTEN = [('Foodfestival', 3, r'food|culina|smaak|street ?eat|proef|bierfest|wijnfest|bbq|happen|vreet|voer\b|terrassen'),
-           ('Koningsdag', 2, r'koningsda|koningsna|konings(?:markt|feest)|dag db one|oranjefeest'), ('Carnaval', 1, r'carnaval|vastelaoves|hakken en stampen'), ('Kermis', 2, r'kermis'),
-           ('Markt', 2, r'markt|braderie|\bfair\b|market'), ('Sport', 1, r'\brun\b|loop\b|marathon|wieler|avond ?(?:4|vier)daagse|toernooi|triat|classic|obstacle|rit\b'),
-           ('Festival', 2, r'festival|muziek|live|dance|concert|openlucht|verknipt|valley|koren'), ('Feest', 2, r'feest|fest\b|kade|zomer|haven|jubileum|bevrijding|dorps|events?\b|veluwade|samen sterker|tour')]
-NIET = r'herdenk|dodenherdenking|stille tocht|straatfeest|buurtfeest|buurtbbq|buurt-?barbecue|burendag(?!.*food)|(?<!food)(?<!foodtruck)personeels|begrafenis|uitvaart|sint ?maarten|sinterklaas|optocht|lampion|bruiloft|verjaardag|vuurwerk|filmopname|processie|collecte|vrijheidsmaaltijd'
+SOORTEN = [('Foodfestival', 3, r'food|culinair|culinaire|culikaravaan|smaakmarkt|smaak aan|\bproeft\b|proeverij|street ?eat|bier ?fest|wijn ?fest|(?:bbq|barbecue|vreet|terrassen).?(?:fest|markt)|happen ?& ?tappen|stoer voer'),
+           ('Koningsdag', 2, r'koningsda|koningsna|konings(?:markt|feest)|oranjefeest'), ('Carnaval', 1, r'carnaval|vastelao|hakken en stampen'), ('Kermis', 2, r'kermis'),
+           ('Markt', 1, r'rommelmarkt|vlooienmarkt|vlomarkt|kofferbak|plant\w*markt|kleed\w* ?markt|snuffelmarkt|boekenmarkt|stoffenmarkt|vrijmarkt|kinder\w*markt'), ('Markt', 2, r'markt|braderie|fair\b|market\b'),
+           ('Sport', 1, r'\brun\b|loop\b|marathon|wieler|avond ?-?(?:4|vier)[ -]?daagse|toernooi|triat|classic|obstacle|rit\b|\brace\b'),
+           ('Festival', 2, r'festival|\blive\b|dance|openlucht(?!th)|verknipt|valley|\balive\b'), ('Festival', 1, r'concert|muziek|koren|theater'),
+           ('Feest', 2, r'dorpsfeest|tentfeest|feestweek|feestweekend|volksfeest|stadsfeest|havenfeest|havendagen|zomerfeest|oogstfeest|bevrijding|oktoberf|pleinfeest|schuttersfeest|piratenf|dorpsdag|visserijdag'),
+           ('Feest', 1, r'feest|fest\b|jubileum|event\b|zomer|veluwade|samen sterker|\btour\b|wijk')]
+# Besloten, te klein of geen evenement voor een foodtruck.
+NIET = r"""herdenk|stille tocht|(?:straat|buurt|hofjes?|tuin|kinder|schoolverlaters)[- ]?(?:feest|bbq|barbecue|borrel|markt|rommelmarkt)|\bstraat|\bbuurt|burendag|personeel|bedrijfsf|bedrijfsb|besloten|borrel|begrafenis|uitvaart|sint[ -]?maarten|sinterklaas|intocht|optocht|lampion|bruiloft|huwelijk|verjaardag|vuurwerk|filmopname|opnamedag|processie|collecte|vrijheidsmaaltijd
+|leden(?:feest|vereniging|dag)|school|student|studie|kerkdienst|viering|openluchtdienst|kerkelijk|receptie|re[uü]nie|vergader|bijeenkomst|diploma|incidentele|festiviteit|schenk|sluitingstijd|kantine|bezwaar|besluit|prijsuitreiking|loterij|geluid|overkapping|standplaats|uw naam|doorkomst|informeren|bingo|klaverjas|dart|oud (?:en|&) ?nieuw|nieuwjaar|vreugdevu|opening|busvervoer|\bmijn\b|friend|(?<!\w)bbq$|^bbq|barbecue$|verkeersmaatregel|tijdelijke|plaatsen van|innemen|toertocht|rondrit|dagenregeling|afsluit|(?:bbq|barbecue)(?!.{0,3}(?:fest|markt))|slaapfeest|banenmarkt|bedrijventoernooi|kaartlees|\bburen\b|verloting|jubileumverkoping|clubtour|overnachting|openluchtzang|naamsbekendheid|kieptrekken|vaste sponsoren|\boprit\b|\bcafe\b.{0,3}$""".replace('\n', '')
+STRAAT = r"(?:[A-Z][\w'’.-]*\s){0,3}[A-Z]?[\w'’.-]*(?:straat|weg|laan|plein|plantsoen|dijk|hof|singel|kade|pad|gracht|dreef|markt|baan|steeg|park|brink|dam|wal|ring|kamp)"
+VOOR = r"^(?:(?:csi )?(?:terrein|weiland) nabij|aangepaste datum|geaccepteerde|evenement(?:en)?(?:melding|vergunning)?|melding|gemeld|ontvangen|kennisgeving|besluit|acceptatie|toestemming|toegekend|binnengekomen|verleende?|aangevraagd|aanvraag|vergunning|klein(?:schalig)?|niet belastend|organiseren(?: van)?|organisatie|organiseert|houden van|het houden|event(?=\s+[A-Z(])|voor|over|op|van|a|het|de|een|t\.?b\.?v\.?|jaarlijkse?)\b[ .:,/()–-]*"
+
+
+def poets(n):
+    """Maakt van een ruwe naam een nette. Geeft '' als er alleen een adres of ambtelijke tekst overblijft."""
+    n = netjes(html.unescape(n)); n = re.sub(r'[|#]+', ' ', n).strip(); m = re.match(r'(?:stichting|vereniging|[A-Z][\w &.]+ B\.?V\.?)\b.{0,50}? voor (?:het |de |een )?(.{6,})', n); n = m[1] if m else n
+    while True:
+        k = re.sub(VOOR, '', n, flags=re.I).strip()
+        if k == n: break
+        n = k
+    n = re.sub(r"\(?\b" + STRAAT + r"\s+\d+[\w-]*(?:\s+t/m\s+\d+)?\)?(?:,?\s*\d{4} ?[A-Z]{2}\b(?:\s+[A-Z][\w'-]+(?:[ -](?:aan|den|de|en|[A-Z][\w-]*))*)?)?", ' ', n)
+    n = re.sub(r"\b(?:[A-Z]\w+ )?\d{4} ?[A-Z]{2}\b.*$", ' ', n)
+    n = re.sub(r"\s+(?:op de locatie|op het perceel|ter hoogte van|ter gelegenheid|waarbij|welke plaats|bestaande uit|aan de|aan het|aan|in het centrum|in de|in het|op het|op de|vanaf|route|d\.d|t/m|tot en met|op volgende|op locatie|voor de jongere)\b.*$", '', n) or n
+    n = re.sub(r"\s+(?:op|in|te|aan|bij|van|voor|en|o|de|het|a|d\.?|met|tijdens|\d{1,2},?\d* en|op \d.*)$", '', n.strip(' .,;:/()–-'))
+    n = re.sub(r'\s+(?:t\.h\.v|t\.b\.v|inzake|nabij|in en nabij)\b.*$', '', n) or n
+    n = re.sub(r'(?:\s+(?:op diverse dagen|tussen|editie|dd|tm|\d{1,2}[.-]\d{1,2}|dd \d+))+$', '', n) or n; n = re.sub(r'\s*@\s*', ' @ ', n)
+    n = re.sub(r'\s+', ' ', n).strip(' .,;:/–-'); n = n + ')' if n.count('(') > n.count(')') else n.lstrip(')')
+    if len(n) < 4 or len(n) > 80 or not re.search('[A-Za-z]{3}', n) or re.fullmatch(r'(?:grote |oude |nieuwe |vis|boter|haven|korte |lange )?markt(?: \d+\w*)?', n, re.I) or (re.fullmatch(STRAAT + r'(?:\s+(?:in|te)\s+.*)?', n) and not re.search(r'markt|konings|kermis|braderie|fair|feest|fest|loop\b|race|carnaval|concert|muziek|live|run\b|daagse|toernooi|culinair|food', n, re.I)): return ''
+    if re.fullmatch(r'(?:grote|lokale|week|oude|nieuwe)? ?markt|muziek|live ?muziek|muziekoptreden|feest(?:je|avond)?|carnaval|festival|event|kermis horeca|open dag|optreden|concert|activiteiten?|diverse.*|jubileum(?:feest)?|toernooi|evenement.*|\d+ ?feest|zomer|live|fair|havenplein.*|locatie .*|test event.*|.*\) finish .*|zomeractiviteit|muziekevenement|festiviteiten', n, re.I): return n if n.lower() == 'carnaval' else ''
+    return 'IJ' + n[2:] if n[:2].lower() == 'ij' else n[0].upper() + n[1:]
+
 
 
 def netjes(s): return re.sub(r'\s+', ' ', s or '').strip()
@@ -139,11 +166,15 @@ def afstand(a, b):
 
 # ---------- Melding naar evenement ----------
 def lees(r):
+    r = {**r, 'gemeente': 'Den Haag' if r['gemeente'] == "'s-Gravenhage" else r['gemeente']}; return lees_(r)
+
+
+def lees_(r):
     """r: {id, titel, gemeente, datum, tekst, url}. Geeft evenementen terug, of een reden om over te slaan."""
-    alles = r['titel'] + '\n' + r.get('tekst', ''); pub = dt.date.fromisoformat(r['datum'][:10]); n = naam(r['titel'], r.get('tekst', ''))
+    alles = r['titel'] + '\n' + r.get('tekst', ''); pub = dt.date.fromisoformat(r['datum'][:10]); n = poets(naam(r['titel'], r.get('tekst', '')))
     if not n: return [], 'geen naam'
     if re.search(NIET, n, re.I) and not re.search('foodtruck', n, re.I): return [], 'niet geschikt'
-    s, k = soort(n, r['titel'])
+    s, k = soort(n, '')
     if not s: return [], 'niet geschikt'
     # Meerjarige vergunning: "2026, 2027 en 2028"
     jaren = [int(x) for x in re.findall(r'\b(20\d\d)\b', alles)] if re.search(r'meerjarig|in de jaren|20\d\d ?- ?20\d\d ?- ?20\d\d', alles, re.I) else []
@@ -180,23 +211,38 @@ def volgend_jaar(d, n):
     return d + dt.timedelta(days=364 if (d + dt.timedelta(days=364)).year == j else 371)
 
 
+def opschonen(E):
+    """Past de huidige regels ook toe op evenementen die eerder zijn opgeslagen."""
+    uit = []
+    for e in E:
+        if not e['bron'].startswith('https://zoek.officielebekendmakingen.nl/'): uit.append(e); continue
+        n = poets(e['naam']); s, k = soort(n, '') if n else (None, 0)
+        if not s or (re.search(NIET, n, re.I) or re.search(NIET, e['naam'], re.I)) and not re.search('foodtruck', n, re.I): continue
+        g = 'Den Haag' if e['gemeente'] == "'s-Gravenhage" else e['gemeente']; p, xy = (e['plaats'], e['xy'])
+        if not xy or g == 'Almere':
+            p, q = plek(g, n); xy = q[:2] if q else None; e = {**e, 'provincie': q[2] if q else ''}
+        uit.append({**e, 'naam': n, 'soort': s, 'kans': k, 'gemeente': g, 'plaats': p, 'xy': xy})
+    return uit
+
+
 def voeg_samen(oud, nieuw, vandaag):
     """Dubbele meldingen samenvoegen en voor elk evenement van afgelopen jaar de volgende editie verwachten."""
-    E = []
+    E, per = [], {}
     for e in sorted(oud + nieuw, key=lambda e: e['gepubliceerd']):
         if e['status'] == 'verwacht': continue
-        z = next((x for x in E if zelfde(x, e) and x['begin'][:4] == e['begin'][:4] and abs((dt.date.fromisoformat(x['begin']) - dt.date.fromisoformat(e['begin'])).days) <= 2), None)
+        buur = per.setdefault(e['gemeente'], [])
+        z = next((x for x in buur if x['begin'][:4] == e['begin'][:4] and abs((dt.date.fromisoformat(x['begin']) - dt.date.fromisoformat(e['begin'])).days) <= 2 and zelfde(x, e)), None)
         if z: z.update({k: e[k] for k in ('begin', 'eind', 'status', 'gepubliceerd', 'bron')}, kans=max(z['kans'], e['kans']), tot=max(z['tot'], e['tot']))
-        else: E.append(dict(e))
+        else: x = dict(e); E.append(x); buur.append(x)
     V = []
     for e in sorted(E, key=lambda e: e['begin'], reverse=True):
         b, f = dt.date.fromisoformat(e['begin']), dt.date.fromisoformat(e['eind'])
         if e['status'] == 'vervallen' or f >= vandaag or ((vandaag - f).days > 400 and e['tot'] < vandaag.year): continue
         nb = volgend_jaar(b, e['naam'])
         while nb < vandaag and nb.year < e['tot']: nb = volgend_jaar(nb, e['naam'])
-        if nb < vandaag or any(zelfde(x, e) and abs((dt.date.fromisoformat(x['begin']) - nb).days) < (3 if x['bron'] == e['bron'] else 60) for x in E + V): continue
-        jr = sorted({int(x['begin'][:4]) for x in E if zelfde(x, e)})
-        V.append({**e, 'id': slug(f"{e['gemeente']}-{e['naam']}-verwacht-{nb}"), 'begin': str(nb), 'eind': str(nb + (f - b)), 'vorige': e['begin'], 'status': 'vast' if e['tot'] >= nb.year else 'verwacht', 'gezien': jr})
+        if nb < vandaag or any(abs((dt.date.fromisoformat(x['begin']) - nb).days) < (3 if x['bron'] == e['bron'] else 60) and zelfde(x, e) for x in per[e['gemeente']]): continue
+        jr = sorted({int(x['begin'][:4]) for x in per[e['gemeente']] if zelfde(x, e)})
+        v = {**e, 'id': slug(f"{e['gemeente']}-{e['naam']}-verwacht-{nb}"), 'begin': str(nb), 'eind': str(nb + (f - b)), 'vorige': e['begin'], 'status': 'vast' if e['tot'] >= nb.year else 'verwacht', 'gezien': jr}; V.append(v); per[e['gemeente']].append(v)
     for v in V:
         if v['status'] == 'vast': v['status'] = 'meerjarig'
     return E, V
@@ -270,18 +316,18 @@ def main():
     if a.bestand: ruw = json.loads(Path(a.bestand).read_text('utf-8')); klaar = set(); oud = {'evenementen': []}
     else:
         if eerste: oud = {'evenementen': [], 'verwerkt': []}; klaar = set()
-        dagen = a.dagen or (400 if eerste else 14); d = vandaag - dt.timedelta(days=dagen)
+        achter = oud.get('achter', True); dagen = a.dagen or (400 if eerste or achter else 14); d = vandaag - dt.timedelta(days=dagen)
         while d <= vandaag:
             e = min(d + dt.timedelta(days=15), vandaag + dt.timedelta(days=1))
             for q in RUBRIEKEN: n, r = zoek(d, e, q); ruw += r; print(f'{d} tot {e} {q}: {len(r)} van {n}')
             d = e
             if d > vandaag: break
-    N, weg, open_ = [], {}, 0; verwerkt = set(klaar)
+    N, weg, open_, over = [], {}, 0, 0; verwerkt = set(klaar)
     for r in ruw:
         if r['id'] in klaar or not r['datum'] or not r['gemeente']: continue
         ev, reden = lees(r)
         if not ev and reden != 'niet geschikt' and not a.bestand and not re.search(NIET, r['titel'], re.I):
-            if open_ >= a.paginas: continue      # volgende keer verder
+            if open_ >= a.paginas: over += 1; continue      # de volgende keer verder
             open_ += 1
             try: r['tekst'] = paginatekst(r['url']); ev, reden = lees(r); time.sleep(.3)
             except Exception as x: print('  overgeslagen:', r['id'], x); continue
@@ -293,12 +339,12 @@ def main():
         for x in json.loads(extra.read_text('utf-8')):
             p, xy = plek(x['gemeente'], x.get('plaats', '')); s, k = soort(x['naam'], x['naam'])
             N.append(dict(id=slug(f"{x['gemeente']}-{x['naam']}-{x['begin']}"), naam=x['naam'], soort=x.get('soort', s or 'Festival'), kans=x.get('kans', k or 2), begin=x['begin'], eind=x.get('eind', x['begin']), gemeente=x['gemeente'], plaats=x.get('plaats', p), provincie=xy[2], xy=xy[:2], status=x.get('status', 'aangekondigd'), gepubliceerd=x.get('gepubliceerd', '2000-01-01'), bron=x['bron'], gezien=[int(x['begin'][:4])], tot=0))
-    E, V = voeg_samen(oud['evenementen'], N, vandaag); grens = str(vandaag - dt.timedelta(days=800)); E = [e for e in E if e['eind'] >= grens]
-    f.write_text(json.dumps({'live': not a.bestand, 'bijgewerkt': str(vandaag), 'evenementen': E, 'verwerkt': sorted(verwerkt)[-60000:] if not a.bestand else []}, ensure_ascii=False, indent=0), 'utf-8')
+    E, V = voeg_samen(opschonen(oud['evenementen']), N, vandaag); grens = str(vandaag - dt.timedelta(days=800)); E = [e for e in E if e['eind'] >= grens]
+    f.write_text(json.dumps({'live': not a.bestand, 'achter': over > 0, 'bijgewerkt': str(vandaag), 'evenementen': E, 'verwerkt': sorted(verwerkt)[-60000:] if not a.bestand else []}, ensure_ascii=False, indent=0), 'utf-8')
     toon = sorted([e for e in E if e['eind'] >= str(vandaag) and e['status'] != 'vervallen'] + V, key=lambda e: e['begin'])
-    toon = [{k: v for k, v in e.items() if k not in ('tot',)} for e in toon]
+    toon = [{k: v for k, v in e.items() if k not in ('tot', 'gepubliceerd', 'provincie')} for e in toon]
     (MAP / 'events.js').write_text('window.AGENDA = ' + json.dumps({'live': not a.bestand, 'bijgewerkt': str(vandaag), 'evenementen': toon}, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c') + ';\n', 'utf-8')
-    print(f'{len(toon)} komende evenementen: {sum(e["status"] in ("verwacht", "meerjarig") for e in toon)} verwacht, de rest gemeld. Niet gebruikt: {weg or "geen"}')
+    print(f'{len(toon)} komende evenementen: {sum(e["status"] in ("verwacht", "meerjarig") for e in toon)} verwacht, de rest gemeld. Niet gebruikt: {weg or "geen"}' + (f' Nog {over} meldingen te openen; de volgende keer gaat het script verder.' if over else ''))
 
 
 if __name__ == '__main__':
