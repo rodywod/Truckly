@@ -21,9 +21,13 @@ function zetKlant(k, o = {}) {
   const vo = woorden(s.voorrang), ui = woorden(s.uitsluit); ev = ALLE.map(e => { const t = (e.naam + ' ' + e.soort).toLowerCase(), g = s.gewicht[e.soort], n = ui.some(w => t.includes(w)) ? 0 : vo.some(w => t.includes(w)) ? 3 : g ?? e.kans; return { ...e, kans: n || (V[e.id]?.status ? 1 : 0) }; }).filter(e => e.kans);
   koppel(); if (window.VOORBEELD) toonBoekingen(); if (F.k !== s.volgorde) F = { ...F, k: s.volgorde, s: s.volgorde };
   if (!TABS[tab] || o.begin) tab = TABS[K.start] ? K.start : 'agenda'; if (o.tab && TABS[o.tab]) tab = o.tab; if (o.begin) mnd = null; document.title = K.merk.titel || APPNAAM;
-  const eigen = K.merk.logo ? `<img src="${E(K.merk.logo)}" alt="${E(K.merk.titel)}">` : K.merk.titel === APPNAAM ? APPLOGO : '', slo = K.merk.slogan ? `<small>${E(K.merk.slogan)}</small>` : '';
-  $('#merk').innerHTML = eigen + (eigen && !slo ? '' : `<span>${eigen ? '' : E(K.merk.titel)}${slo}</span>`);
+  toonMerk();
   $('#soort').innerHTML = '<option value="">Alle soorten</option>' + [...new Set(ev.map(e => e.soort))].sort().map(k => `<option>${E(k)}</option>`).join(''); velden(); teken(o.begin ? 'tab' : '');
+}
+// Bovenaan staat het logo van het bedrijf: eerst wat iemand zelf in het profiel koos, anders dat uit het beheer. Truckly staat er dan klein bij.
+function toonMerk() {
+  const zelf = proef ? null : window.ACCOUNT?.logo, src = zelf?.src || K.merk.logo, eigen = src ? `<img src="${E(src)}" alt="${E(zelf ? P.truck || 'Je bedrijfslogo' : K.merk.titel)}"${zelf?.vlak ? ' class="vlak"' : ''}>` : K.merk.titel === APPNAAM ? APPLOGO : '', slo = K.merk.slogan ? `<small>${E(K.merk.slogan)}</small>` : '';
+  $('#merk').innerHTML = eigen + (eigen && !slo ? '' : `<span>${eigen ? '' : E(K.merk.titel)}${slo}</span>`); $('#applogo').innerHTML = eigen === APPLOGO ? '' : APPLOGO;
 }
 // In het voorbeeldvenster staan een paar verzonnen boekingen, zodat de boekingskleur te zien is.
 function toonBoekingen() { let tot = 0; const n = {}; for (const e of pas()) { const m = MK(e.b); if ((n[m] || 0) < 2 && e.b > tot && e.f - e.b < 3 * DAG && e.b.getDate() > (n[m] ? 14 : 3)) { n[m] = (n[m] || 0) + 1; tot = +e.f; V[e.id] = { id: e.id, naam: e.naam, gemeente: e.gemeente, plaats: e.plaats, begin: e.begin, eind: e.eind, notitie: '', status: 'geboekt' }; } } }
@@ -131,7 +135,7 @@ let zoekT; document.addEventListener('input', x => { const i = x.target.id; if (
 addEventListener('hashchange', () => { const h = location.hash.slice(1); if (!proef && TABS[h] && h !== tab) { tab = h; teken('tab'); } });
 $('#pl').innerHTML = Object.keys(PL).sort().map(k => `<option value="${E(k)}">`).join(''); 
 $('#bij').textContent = A.bijgewerkt ? `Bijgewerkt op ${fm(D(A.bijgewerkt), { day: 'numeric', month: 'long', year: 'numeric' })}.` : 'Nog geen gegevens. Start eerst het ophaalscript.';
-window.Agenda = { zetKlant, geef, toast, E, PL, tab: () => tab, klant: () => K, profiel: () => P, volg: () => V, zetProfiel: x => { P = { ...P, ...x }; bewaarP(); }, mijn: () => zetKlant(window.KLANT || {}, { begin: 1 }), begin: () => { zetKlant(window.KLANT || {}, { begin: 1, tab: location.hash.slice(1) }); intro(); start(); } };
+window.Agenda = { toonMerk, zetKlant, geef, toast, E, PL, tab: () => tab, klant: () => K, profiel: () => P, volg: () => V, zetProfiel: x => { P = { ...P, ...x }; bewaarP(); }, mijn: () => zetKlant(window.KLANT || {}, { begin: 1 }), begin: () => { zetKlant(window.KLANT || {}, { begin: 1, tab: location.hash.slice(1) }); intro(); start(); } };
 // Voorbeeldvenster in het beheer: luistert alleen naar de pagina waar het in staat. Anders start konto.js de agenda, na het inloggen.
 const inBeeld = location.hash === '#voorbeeld' && parent !== window; K = maakKlant(); stijl(K);
 if (inBeeld) { window.VOORBEELD = true; let een = true; addEventListener('message', x => { if (x.source !== parent) return; if (x.data?.speel) { intro(); return $('#site').hidden ? 0 : teken('tab'); } if (!x.data?.klant) return; const o = { proef: true, tab: x.data.tab, begin: een }, y = scrollY, p = document.querySelector('#poort'), inl = x.data.tab === 'inloggen'; een = false; const wis = !!o.tab && o.tab !== tab; zetKlant(x.data.klant, o); if (wis) teken('tab'); document.querySelector('#site').hidden = inl; if (inl) window.KONTO?.inlog(); else if (p) p.hidden = true; scrollTo(0, y); }); zetKlant({}, { proef: true }); addEventListener('load', () => parent.postMessage({ agendaKlaar: 1 }, '*')); }
