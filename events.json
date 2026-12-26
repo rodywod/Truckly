@@ -1,7 +1,7 @@
 {
 "live": true,
 "achter": true,
-"bijgewerkt": "2026-12-24",
+"bijgewerkt": "2026-12-26",
 "evenementen": [
 {
 "id": "middelburg-culikaravaan-2027-08-11",
@@ -484,28 +484,6 @@
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-499296.html",
 "gezien": [
 2025
-],
-"tot": 0
-},
-{
-"id": "oss-carnaval-op-de-singel-2026-02-14",
-"naam": "Carnaval",
-"soort": "Carnaval",
-"kans": 1,
-"begin": "2026-02-14",
-"eind": "2026-02-14",
-"gemeente": "Oss",
-"plaats": "Berghem",
-"provincie": "Noord-Brabant",
-"xy": [
-51.77,
-5.568
-],
-"status": "aangevraagd",
-"gepubliceerd": "2026-01-19",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-22246.html",
-"gezien": [
-2026
 ],
 "tot": 0
 },
@@ -1984,28 +1962,6 @@
 "tot": 0
 },
 {
-"id": "texel-rotary-santa-run-2025-12-20",
-"naam": "Rotary Santa Run",
-"soort": "Sport",
-"kans": 1,
-"begin": "2025-12-20",
-"eind": "2025-12-20",
-"gemeente": "Texel",
-"plaats": "Texel",
-"provincie": "Noord-Holland",
-"xy": [
-53.054,
-4.797
-],
-"status": "verleend",
-"gepubliceerd": "2025-12-19",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-553751.html",
-"gezien": [
-2025
-],
-"tot": 0
-},
-{
 "id": "zoetermeer-santa-evening-run-2025-12-20",
 "naam": "Santa Evening Run",
 "soort": "Sport",
@@ -2046,28 +2002,6 @@
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-506493.html",
 "gezien": [
 2025
-],
-"tot": 0
-},
-{
-"id": "breda-winterfeesten-teteringen-2026-01-09",
-"naam": "Winterfeesten Teteringen",
-"soort": "Feest",
-"kans": 1,
-"begin": "2026-01-11",
-"eind": "2026-01-11",
-"gemeente": "Breda",
-"plaats": "Teteringen",
-"provincie": "Noord-Brabant",
-"xy": [
-51.609,
-4.821
-],
-"status": "verleend",
-"gepubliceerd": "2025-12-30",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-572945.html",
-"gezien": [
-2026
 ],
 "tot": 0
 },
@@ -2226,28 +2160,6 @@
 "tot": 0
 },
 {
-"id": "berkelland-schuur-feest-bie-dibbelink-2026-03-07",
-"naam": "Schuur)feest bie Dibbelink",
-"soort": "Feest",
-"kans": 1,
-"begin": "2026-03-07",
-"eind": "2026-03-08",
-"gemeente": "Berkelland",
-"plaats": "Geesteren",
-"provincie": "Gelderland",
-"xy": [
-52.139,
-6.526
-],
-"status": "verleend",
-"gepubliceerd": "2026-01-19",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-176.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
 "id": "gulpen-wittem-lttb-verkeersveiligheidsevent-2025-12-08",
 "naam": "LTTB Verkeersveiligheidsevent",
 "soort": "Feest",
@@ -2398,28 +2310,6 @@
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-508664.html",
 "gezien": [
 2025
-],
-"tot": 0
-},
-{
-"id": "breda-carnavalsactiviteiten-van-de-bak-prinsenbeek-2026-02-14",
-"naam": "Carnavalsactiviteiten van de BAK Prinsenbeek",
-"soort": "Carnaval",
-"kans": 1,
-"begin": "2026-02-16",
-"eind": "2026-02-16",
-"gemeente": "Breda",
-"plaats": "Prinsenbeek",
-"provincie": "Noord-Brabant",
-"xy": [
-51.598,
-4.713
-],
-"status": "verleend",
-"gepubliceerd": "2026-02-02",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-45987.html",
-"gezien": [
-2026
 ],
 "tot": 0
 },
@@ -3150,28 +3040,6 @@
 "tot": 0
 },
 {
-"id": "leeuwarden-mestfest-2026-03-13",
-"naam": "MestFest",
-"soort": "Feest",
-"kans": 1,
-"begin": "2026-03-13",
-"eind": "2026-03-15",
-"gemeente": "Leeuwarden",
-"plaats": "Warten",
-"provincie": "Friesland",
-"xy": [
-53.15,
-5.9
-],
-"status": "verleend",
-"gepubliceerd": "2026-01-15",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-17848.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
 "id": "apeldoorn-beekbergense-kerstmarkt-d-d-2025-12-13",
 "naam": "Beekbergense Kerstmarkt",
 "soort": "Markt",
@@ -3502,28 +3370,6 @@
 "tot": 0
 },
 {
-"id": "maastricht-carnaval-fretz-nevenactiviteit-2026-02-13",
-"naam": "Carnaval Fretz Nevenactiviteit",
-"soort": "Carnaval",
-"kans": 1,
-"begin": "2026-02-13",
-"eind": "2026-02-17",
-"gemeente": "Maastricht",
-"plaats": "Maastricht",
-"provincie": "Limburg",
-"xy": [
-50.848,
-5.689
-],
-"status": "aangevraagd",
-"gepubliceerd": "2026-01-29",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-40645.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
 "id": "tiel-evenement-dickens-festijn-met-kerstmarkt-2025-11-25",
 "naam": "Dickens Festijn met kerstmarkt",
 "soort": "Markt",
@@ -3634,28 +3480,6 @@
 "tot": 0
 },
 {
-"id": "houten-koningsdag-2026-04-27",
-"naam": "Koningsdag",
-"soort": "Koningsdag",
-"kans": 2,
-"begin": "2026-04-27",
-"eind": "2026-04-27",
-"gemeente": "Houten",
-"plaats": "Houten",
-"provincie": "Utrecht",
-"xy": [
-52.028,
-5.168
-],
-"status": "aangevraagd",
-"gepubliceerd": "2026-02-18",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-74043.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
 "id": "houten-avond4daagse-2025-11-26",
 "naam": "Avond4daagse",
 "soort": "Sport",
@@ -3740,28 +3564,6 @@
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-508129.html",
 "gezien": [
 2025
-],
-"tot": 0
-},
-{
-"id": "brunssum-de-parelloop-te-houden-2026-03-22",
-"naam": "Parelloop, te houden",
-"soort": "Sport",
-"kans": 1,
-"begin": "2026-03-22",
-"eind": "2026-03-22",
-"gemeente": "Brunssum",
-"plaats": "Brunssum",
-"provincie": "Limburg",
-"xy": [
-50.947,
-5.971
-],
-"status": "aangevraagd",
-"gepubliceerd": "2026-01-21",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-19701.html",
-"gezien": [
-2026
 ],
 "tot": 0
 },
@@ -3986,28 +3788,6 @@
 "tot": 0
 },
 {
-"id": "tilburg-carnaval-2025-11-26",
-"naam": "Carnaval",
-"soort": "Carnaval",
-"kans": 1,
-"begin": "2025-11-28",
-"eind": "2025-11-28",
-"gemeente": "Tilburg",
-"plaats": "Tilburg",
-"provincie": "Noord-Brabant",
-"xy": [
-51.556,
-5.091
-],
-"status": "aangevraagd",
-"gepubliceerd": "2025-11-28",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-518453.html",
-"gezien": [
-2025
-],
-"tot": 0
-},
-{
 "id": "tilburg-carnaval-2026-01-16",
 "naam": "Carnaval",
 "soort": "Carnaval",
@@ -4030,32 +3810,10 @@
 "tot": 0
 },
 {
-"id": "tilburg-carnaval-2026-02-13",
-"naam": "Carnaval",
-"soort": "Carnaval",
-"kans": 1,
-"begin": "2026-02-18",
-"eind": "2026-02-18",
-"gemeente": "Tilburg",
-"plaats": "Tilburg",
-"provincie": "Noord-Brabant",
-"xy": [
-51.556,
-5.091
-],
-"status": "aangevraagd",
-"gepubliceerd": "2025-11-28",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-518453.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
 "id": "aalten-apv-melding-carbidschieten-met-muziek-2025-11-26",
 "naam": "Apv melding Carbidschieten met muziek",
 "soort": "Festival",
-"kans": 2,
+"kans": 1,
 "begin": "2025-11-26",
 "eind": "2025-11-26",
 "gemeente": "Aalten",
@@ -4202,6 +3960,50 @@
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-515277.html",
 "gezien": [
 2025
+],
+"tot": 0
+},
+{
+"id": "tilburg-carnaval-2025-11-26",
+"naam": "Carnaval",
+"soort": "Carnaval",
+"kans": 1,
+"begin": "2025-11-28",
+"eind": "2025-11-28",
+"gemeente": "Tilburg",
+"plaats": "Tilburg",
+"provincie": "Noord-Brabant",
+"xy": [
+51.556,
+5.091
+],
+"status": "aangevraagd",
+"gepubliceerd": "2025-11-28",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-518453.html",
+"gezien": [
+2025
+],
+"tot": 0
+},
+{
+"id": "tilburg-carnaval-2026-02-13",
+"naam": "Carnaval",
+"soort": "Carnaval",
+"kans": 1,
+"begin": "2026-02-18",
+"eind": "2026-02-18",
+"gemeente": "Tilburg",
+"plaats": "Tilburg",
+"provincie": "Noord-Brabant",
+"xy": [
+51.556,
+5.091
+],
+"status": "aangevraagd",
+"gepubliceerd": "2025-11-28",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-518453.html",
+"gezien": [
+2026
 ],
 "tot": 0
 },
@@ -4752,28 +4554,6 @@
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-520119.html",
 "gezien": [
 2025
-],
-"tot": 0
-},
-{
-"id": "alkmaar-jaarlijkse-knolselderij-en-snertevent-2026-01-31",
-"naam": "Knolselderij- en snertevent",
-"soort": "Feest",
-"kans": 1,
-"begin": "2026-01-31",
-"eind": "2026-01-31",
-"gemeente": "Alkmaar",
-"plaats": "Zuidschermer",
-"provincie": "Noord-Holland",
-"xy": [
-52.585,
-4.779
-],
-"status": "verleend",
-"gepubliceerd": "2025-12-08",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-533596.html",
-"gezien": [
-2026
 ],
 "tot": 0
 },
@@ -5394,50 +5174,6 @@
 "tot": 0
 },
 {
-"id": "losser-evenement-carnaval-teylersplein-2026-02-14",
-"naam": "Carnaval Teylersplein",
-"soort": "Carnaval",
-"kans": 1,
-"begin": "2026-02-14",
-"eind": "2026-02-14",
-"gemeente": "Losser",
-"plaats": "Losser",
-"provincie": "Overijssel",
-"xy": [
-52.261,
-7.004
-],
-"status": "verleend",
-"gepubliceerd": "2026-01-14",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-15413.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
-"id": "losser-evenement-carnaval-teylersplein-2026-02-17",
-"naam": "Carnaval Teylersplein",
-"soort": "Carnaval",
-"kans": 1,
-"begin": "2026-02-17",
-"eind": "2026-02-17",
-"gemeente": "Losser",
-"plaats": "Losser",
-"provincie": "Overijssel",
-"xy": [
-52.261,
-7.004
-],
-"status": "verleend",
-"gepubliceerd": "2026-01-14",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-15413.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
 "id": "weert-oliebollenloop-2025-12-31",
 "naam": "Oliebollenloop",
 "soort": "Sport",
@@ -5544,28 +5280,6 @@
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-525094.html",
 "gezien": [
 2025
-],
-"tot": 0
-},
-{
-"id": "goirle-carnaval-2026-02-13",
-"naam": "Carnaval",
-"soort": "Carnaval",
-"kans": 1,
-"begin": "2026-02-13",
-"eind": "2026-02-16",
-"gemeente": "Goirle",
-"plaats": "Goirle",
-"provincie": "Noord-Brabant",
-"xy": [
-51.521,
-5.067
-],
-"status": "verleend",
-"gepubliceerd": "2026-01-16",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-19794.html",
-"gezien": [
-2026
 ],
 "tot": 0
 },
@@ -6186,28 +5900,6 @@
 "tot": 0
 },
 {
-"id": "breda-brrrewda-beerfest-2026-01-17",
-"naam": "Brrrewda Beerfest",
-"soort": "Feest",
-"kans": 1,
-"begin": "2026-01-17",
-"eind": "2026-01-17",
-"gemeente": "Breda",
-"plaats": "Breda",
-"provincie": "Noord-Brabant",
-"xy": [
-51.587,
-4.776
-],
-"status": "verleend",
-"gepubliceerd": "2026-01-08",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-6149.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
 "id": "delft-kerstmarkt-bikolaan-2025-12-04",
 "naam": "Kerstmarkt Bikolaan",
 "soort": "Markt",
@@ -6296,28 +5988,6 @@
 "tot": 0
 },
 {
-"id": "dantumadiel-kermis-2026-05-06",
-"naam": "Kermis",
-"soort": "Kermis",
-"kans": 2,
-"begin": "2026-05-06",
-"eind": "2026-05-10",
-"gemeente": "Dantumadiel",
-"plaats": "Dantumadiel",
-"provincie": "Friesland",
-"xy": [
-53.29,
-5.998
-],
-"status": "aangevraagd",
-"gepubliceerd": "2026-03-25",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-129441.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
 "id": "delft-rotary-santa-run-2025-12-04",
 "naam": "Rotary Santa Run",
 "soort": "Sport",
@@ -6402,28 +6072,6 @@
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-528923.html",
 "gezien": [
 2025
-],
-"tot": 0
-},
-{
-"id": "beuningen-carnavalsfeest-t-nuchtere-kalf-in-sporthal-dorpshuis-de-kloosterhof-2026-02-13",
-"naam": "Carnavalsfeest t Nuchtere Kalf in sporthal/dorpshuis De Kloosterhof",
-"soort": "Carnaval",
-"kans": 1,
-"begin": "2026-02-13",
-"eind": "2026-02-17",
-"gemeente": "Beuningen",
-"plaats": "Beuningen",
-"provincie": "Gelderland",
-"xy": [
-51.861,
-5.767
-],
-"status": "verleend",
-"gepubliceerd": "2025-12-29",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-572023.html",
-"gezien": [
-2026
 ],
 "tot": 0
 },
@@ -6862,6 +6510,28 @@
 "tot": 0
 },
 {
+"id": "alkmaar-jaarlijkse-knolselderij-en-snertevent-2026-01-31",
+"naam": "Knolselderij- en snertevent",
+"soort": "Feest",
+"kans": 1,
+"begin": "2026-01-31",
+"eind": "2026-01-31",
+"gemeente": "Alkmaar",
+"plaats": "Zuidschermer",
+"provincie": "Noord-Holland",
+"xy": [
+52.585,
+4.779
+],
+"status": "verleend",
+"gepubliceerd": "2025-12-08",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-533596.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
 "id": "het-hogeland-kerstmarkt-2025-12-12",
 "naam": "Kerstmarkt",
 "soort": "Markt",
@@ -7236,28 +6906,6 @@
 "tot": 0
 },
 {
-"id": "zaltbommel-two-rivers-marathon-2026-03-15",
-"naam": "Two Rivers Marathon",
-"soort": "Sport",
-"kans": 1,
-"begin": "2026-03-15",
-"eind": "2026-03-15",
-"gemeente": "Zaltbommel",
-"plaats": "Zaltbommel",
-"provincie": "Gelderland",
-"xy": [
-51.81,
-5.244
-],
-"status": "verleend",
-"gepubliceerd": "2026-02-06",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-53608.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
 "id": "maastricht-carnaval-nevenactiviteit-la-bonne-femme-2025-12-08",
 "naam": "Carnaval nevenactiviteit La Bonne Femme",
 "soort": "Carnaval",
@@ -7408,28 +7056,6 @@
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-533596.html",
 "gezien": [
 2025
-],
-"tot": 0
-},
-{
-"id": "maastricht-carnaval-nevenactiviteit-rumors-2026-02-16",
-"naam": "Carnaval NEVENACTIVITEIT Rumors",
-"soort": "Carnaval",
-"kans": 1,
-"begin": "2026-02-16",
-"eind": "2026-02-16",
-"gemeente": "Maastricht",
-"plaats": "Maastricht",
-"provincie": "Limburg",
-"xy": [
-50.848,
-5.689
-],
-"status": "aangevraagd",
-"gepubliceerd": "2025-12-22",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-560862.html",
-"gezien": [
-2026
 ],
 "tot": 0
 },
@@ -7918,28 +7544,6 @@
 "tot": 0
 },
 {
-"id": "hengelo-koningsnacht-en-dag-bij-daantjes-oald-hengel-2026-04-26",
-"naam": "Koningsnacht en - dag bij Daantjes Oald Hengel",
-"soort": "Koningsdag",
-"kans": 2,
-"begin": "2026-04-26",
-"eind": "2026-04-27",
-"gemeente": "Hengelo",
-"plaats": "Hengelo",
-"provincie": "Overijssel",
-"xy": [
-52.266,
-6.793
-],
-"status": "aangevraagd",
-"gepubliceerd": "2026-01-22",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-27159.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
 "id": "stein-rommelmarkt-t-meldert-2026-03-15",
 "naam": "Rommelmarkt t Meldert",
 "soort": "Markt",
@@ -8182,28 +7786,6 @@
 "tot": 0
 },
 {
-"id": "berkelland-oranjemarkt-2026-04-27",
-"naam": "Oranjemarkt",
-"soort": "Markt",
-"kans": 2,
-"begin": "2026-04-27",
-"eind": "2026-04-27",
-"gemeente": "Berkelland",
-"plaats": "Eibergen",
-"provincie": "Gelderland",
-"xy": [
-52.1,
-6.649
-],
-"status": "verleend",
-"gepubliceerd": "2026-01-21",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-17060.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
 "id": "medemblik-vlooienmarkt-2026-02-08",
 "naam": "Vlooienmarkt",
 "soort": "Markt",
@@ -8242,50 +7824,6 @@
 "status": "aangevraagd",
 "gepubliceerd": "2025-12-10",
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-538352.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
-"id": "berkelland-carnaval-in-t-spieker-2026-02-13",
-"naam": "Carnaval in t Spieker",
-"soort": "Carnaval",
-"kans": 1,
-"begin": "2026-02-13",
-"eind": "2026-02-13",
-"gemeente": "Berkelland",
-"plaats": "Eibergen",
-"provincie": "Gelderland",
-"xy": [
-52.1,
-6.649
-],
-"status": "verleend",
-"gepubliceerd": "2026-01-14",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-7645.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
-"id": "berkelland-tijdrit-van-wielrennerswedstrijd-olympia-s-tour-2026-03-26",
-"naam": "Tijdrit van wielrennerswedstrijd Olympia's Tour",
-"soort": "Sport",
-"kans": 1,
-"begin": "2026-03-26",
-"eind": "2026-03-26",
-"gemeente": "Berkelland",
-"plaats": "Beltrum",
-"provincie": "Gelderland",
-"xy": [
-52.067,
-6.564
-],
-"status": "verleend",
-"gepubliceerd": "2026-01-21",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-17613.html",
 "gezien": [
 2026
 ],
@@ -8402,28 +7940,6 @@
 "tot": 0
 },
 {
-"id": "maastricht-carnaval-nevenactiviteit-stadsherberg-tapperij-de-poshoorn-2025-12-10",
-"naam": "Carnaval NEVENACTIVITEIT Stadsherberg & Tapperij De Poshoorn",
-"soort": "Carnaval",
-"kans": 1,
-"begin": "2025-12-11",
-"eind": "2025-12-11",
-"gemeente": "Maastricht",
-"plaats": "Maastricht",
-"provincie": "Limburg",
-"xy": [
-50.848,
-5.689
-],
-"status": "aangevraagd",
-"gepubliceerd": "2025-12-11",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-540078.html",
-"gezien": [
-2025
-],
-"tot": 0
-},
-{
 "id": "schiedam-luikse-snuffelmarkten-2025-12-10",
 "naam": "Luikse snuffelmarkten",
 "soort": "Markt",
@@ -8508,6 +8024,28 @@
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-538105.html",
 "gezien": [
 2026
+],
+"tot": 0
+},
+{
+"id": "maastricht-carnaval-nevenactiviteit-stadsherberg-tapperij-de-poshoorn-2025-12-10",
+"naam": "Carnaval NEVENACTIVITEIT Stadsherberg & Tapperij De Poshoorn",
+"soort": "Carnaval",
+"kans": 1,
+"begin": "2025-12-11",
+"eind": "2025-12-11",
+"gemeente": "Maastricht",
+"plaats": "Maastricht",
+"provincie": "Limburg",
+"xy": [
+50.848,
+5.689
+],
+"status": "aangevraagd",
+"gepubliceerd": "2025-12-11",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-540078.html",
+"gezien": [
+2025
 ],
 "tot": 0
 },
@@ -8889,7 +8427,7 @@
 "id": "altena-winterfeesten-in-almkerk-2025-12-11",
 "naam": "Winterfeesten in Almkerk",
 "soort": "Feest",
-"kans": 3,
+"kans": 1,
 "begin": "2025-12-11",
 "eind": "2025-12-11",
 "gemeente": "Altena",
@@ -8911,7 +8449,7 @@
 "id": "altena-winterfeesten-in-almkerk-2025-12-27",
 "naam": "Winterfeesten in Almkerk",
 "soort": "Feest",
-"kans": 3,
+"kans": 1,
 "begin": "2025-12-27",
 "eind": "2025-12-27",
 "gemeente": "Altena",
@@ -9080,28 +8618,6 @@
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-541437.html",
 "gezien": [
 2025
-],
-"tot": 0
-},
-{
-"id": "breda-carnaval-in-t-aogje-2026-02-13",
-"naam": "Carnaval in t Aogje",
-"soort": "Carnaval",
-"kans": 1,
-"begin": "2026-02-17",
-"eind": "2026-02-17",
-"gemeente": "Breda",
-"plaats": "Breda",
-"provincie": "Noord-Brabant",
-"xy": [
-51.587,
-4.776
-],
-"status": "verleend",
-"gepubliceerd": "2026-01-27",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-35872.html",
-"gezien": [
-2026
 ],
 "tot": 0
 },
@@ -10052,28 +9568,6 @@
 "tot": 0
 },
 {
-"id": "apeldoorn-waterloopleinmarkt-2026-06-06",
-"naam": "Waterloopleinmarkt",
-"soort": "Markt",
-"kans": 2,
-"begin": "2026-06-06",
-"eind": "2026-06-06",
-"gemeente": "Apeldoorn",
-"plaats": "Ugchelen",
-"provincie": "Gelderland",
-"xy": [
-52.185,
-5.932
-],
-"status": "aangevraagd",
-"gepubliceerd": "2026-01-16",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-19927.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
 "id": "eindhoven-ontheffing-art-35-carnaval-in-d-n-schuur-2025-12-15",
 "naam": "Ontheffing art. 35 Carnaval In d'n Schuur",
 "soort": "Carnaval",
@@ -10376,94 +9870,6 @@
 "status": "aangevraagd",
 "gepubliceerd": "2025-12-16",
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-547503.html",
-"gezien": [
-2025
-],
-"tot": 0
-},
-{
-"id": "oss-saluutschoten-i-v-m-koningsdag-2026-04-27",
-"naam": "Saluutschoten i.v.m. koningsdag",
-"soort": "Koningsdag",
-"kans": 2,
-"begin": "2026-04-27",
-"eind": "2026-04-27",
-"gemeente": "Oss",
-"plaats": "Megen",
-"provincie": "Noord-Brabant",
-"xy": [
-51.822,
-5.562
-],
-"status": "aangevraagd",
-"gepubliceerd": "2026-01-30",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-42703.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
-"id": "maastricht-carnaval-raamverkoop-petit-cafe-moriaan-2025-12-16",
-"naam": "Carnaval Raamverkoop Petit Café Moriaan",
-"soort": "Carnaval",
-"kans": 1,
-"begin": "2025-12-18",
-"eind": "2025-12-18",
-"gemeente": "Maastricht",
-"plaats": "Maastricht",
-"provincie": "Limburg",
-"xy": [
-50.848,
-5.689
-],
-"status": "aangevraagd",
-"gepubliceerd": "2025-12-18",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-553952.html",
-"gezien": [
-2025
-],
-"tot": 0
-},
-{
-"id": "maastricht-carnaval-raamverkoop-petit-cafe-moriaan-2026-02-13",
-"naam": "Carnaval Raamverkoop Petit Café Moriaan",
-"soort": "Carnaval",
-"kans": 1,
-"begin": "2026-02-15",
-"eind": "2026-02-17",
-"gemeente": "Maastricht",
-"plaats": "Maastricht",
-"provincie": "Limburg",
-"xy": [
-50.848,
-5.689
-],
-"status": "aangevraagd",
-"gepubliceerd": "2026-02-02",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-45881.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
-"id": "maastricht-carnaval-nevenactiviteit-cafe-la-cle-2025-12-16",
-"naam": "Carnaval NEVENACTIVITEIT Café La Clé",
-"soort": "Carnaval",
-"kans": 1,
-"begin": "2025-12-18",
-"eind": "2025-12-18",
-"gemeente": "Maastricht",
-"plaats": "Maastricht",
-"provincie": "Limburg",
-"xy": [
-50.848,
-5.689
-],
-"status": "aangevraagd",
-"gepubliceerd": "2025-12-18",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-554081.html",
 "gezien": [
 2025
 ],
@@ -10932,28 +10338,6 @@
 "tot": 0
 },
 {
-"id": "berkelland-oktoberfest-in-maart-2026-03-14",
-"naam": "Oktoberfest in maart",
-"soort": "Feest",
-"kans": 2,
-"begin": "2026-03-14",
-"eind": "2026-03-14",
-"gemeente": "Berkelland",
-"plaats": "Beltrum",
-"provincie": "Gelderland",
-"xy": [
-52.067,
-6.564
-],
-"status": "verleend",
-"gepubliceerd": "2026-01-21",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-17698.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
 "id": "borne-carnavalsfeest-2026-02-12",
 "naam": "Carnavalsfeest",
 "soort": "Carnaval",
@@ -11080,94 +10464,6 @@
 "status": "aangevraagd",
 "gepubliceerd": "2025-12-17",
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-550615.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
-"id": "arnhem-koningsnacht-en-dag-2025-12-17",
-"naam": "Koningsnacht- en dag",
-"soort": "Koningsdag",
-"kans": 2,
-"begin": "2025-12-18",
-"eind": "2025-12-18",
-"gemeente": "Arnhem",
-"plaats": "Arnhem",
-"provincie": "Gelderland",
-"xy": [
-51.98,
-5.911
-],
-"status": "aangevraagd",
-"gepubliceerd": "2025-12-18",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-552808.html",
-"gezien": [
-2025
-],
-"tot": 0
-},
-{
-"id": "arnhem-koningsnacht-en-dag-2026-04-26",
-"naam": "Koningsnacht- en dag",
-"soort": "Koningsdag",
-"kans": 2,
-"begin": "2026-04-26",
-"eind": "2026-04-27",
-"gemeente": "Arnhem",
-"plaats": "Arnhem",
-"provincie": "Gelderland",
-"xy": [
-51.98,
-5.911
-],
-"status": "aangevraagd",
-"gepubliceerd": "2025-12-18",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-552808.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
-"id": "utrecht-koningsdag-in-lrc-2025-12-17",
-"naam": "Koningsdag in LRC",
-"soort": "Koningsdag",
-"kans": 2,
-"begin": "2025-12-19",
-"eind": "2025-12-19",
-"gemeente": "Utrecht",
-"plaats": "Utrecht",
-"provincie": "Utrecht",
-"xy": [
-52.091,
-5.122
-],
-"status": "aangevraagd",
-"gepubliceerd": "2025-12-19",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-557565.html",
-"gezien": [
-2025
-],
-"tot": 0
-},
-{
-"id": "utrecht-koningsdag-in-lrc-2026-04-27",
-"naam": "Koningsdag in LRC",
-"soort": "Koningsdag",
-"kans": 2,
-"begin": "2026-04-27",
-"eind": "2026-04-27",
-"gemeente": "Utrecht",
-"plaats": "Utrecht",
-"provincie": "Utrecht",
-"xy": [
-52.091,
-5.122
-],
-"status": "aangevraagd",
-"gepubliceerd": "2026-01-16",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-19672.html",
 "gezien": [
 2026
 ],
@@ -11416,50 +10712,6 @@
 "tot": 0
 },
 {
-"id": "arnhem-koningsdag-jacobiberg-2025-12-17",
-"naam": "Koningsdag Jacobiberg",
-"soort": "Koningsdag",
-"kans": 2,
-"begin": "2025-12-18",
-"eind": "2025-12-18",
-"gemeente": "Arnhem",
-"plaats": "Arnhem",
-"provincie": "Gelderland",
-"xy": [
-51.98,
-5.911
-],
-"status": "aangevraagd",
-"gepubliceerd": "2025-12-18",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-552799.html",
-"gezien": [
-2025
-],
-"tot": 0
-},
-{
-"id": "arnhem-koningsdag-jacobiberg-2026-04-27",
-"naam": "Koningsdag Jacobiberg",
-"soort": "Koningsdag",
-"kans": 2,
-"begin": "2026-04-26",
-"eind": "2026-04-27",
-"gemeente": "Arnhem",
-"plaats": "Arnhem",
-"provincie": "Gelderland",
-"xy": [
-51.98,
-5.911
-],
-"status": "aangevraagd",
-"gepubliceerd": "2026-01-13",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-12410.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
 "id": "arnhem-korenmarkt-feestcafe-2025-12-17",
 "naam": "Korenmarkt Feestcafé",
 "soort": "Markt",
@@ -11520,6 +10772,116 @@
 "status": "aangevraagd",
 "gepubliceerd": "2025-12-17",
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-538119.html",
+"gezien": [
+2025
+],
+"tot": 0
+},
+{
+"id": "maastricht-carnaval-raamverkoop-petit-cafe-moriaan-2025-12-16",
+"naam": "Carnaval Raamverkoop Petit Café Moriaan",
+"soort": "Carnaval",
+"kans": 1,
+"begin": "2025-12-18",
+"eind": "2025-12-18",
+"gemeente": "Maastricht",
+"plaats": "Maastricht",
+"provincie": "Limburg",
+"xy": [
+50.848,
+5.689
+],
+"status": "aangevraagd",
+"gepubliceerd": "2025-12-18",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-553952.html",
+"gezien": [
+2025
+],
+"tot": 0
+},
+{
+"id": "maastricht-carnaval-nevenactiviteit-cafe-la-cle-2025-12-16",
+"naam": "Carnaval NEVENACTIVITEIT Café La Clé",
+"soort": "Carnaval",
+"kans": 1,
+"begin": "2025-12-18",
+"eind": "2025-12-18",
+"gemeente": "Maastricht",
+"plaats": "Maastricht",
+"provincie": "Limburg",
+"xy": [
+50.848,
+5.689
+],
+"status": "aangevraagd",
+"gepubliceerd": "2025-12-18",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-554081.html",
+"gezien": [
+2025
+],
+"tot": 0
+},
+{
+"id": "arnhem-koningsnacht-en-dag-2025-12-17",
+"naam": "Koningsnacht- en dag",
+"soort": "Koningsdag",
+"kans": 2,
+"begin": "2025-12-18",
+"eind": "2025-12-18",
+"gemeente": "Arnhem",
+"plaats": "Arnhem",
+"provincie": "Gelderland",
+"xy": [
+51.98,
+5.911
+],
+"status": "aangevraagd",
+"gepubliceerd": "2025-12-18",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-552808.html",
+"gezien": [
+2025
+],
+"tot": 0
+},
+{
+"id": "arnhem-koningsnacht-en-dag-2026-04-26",
+"naam": "Koningsnacht- en dag",
+"soort": "Koningsdag",
+"kans": 2,
+"begin": "2026-04-26",
+"eind": "2026-04-27",
+"gemeente": "Arnhem",
+"plaats": "Arnhem",
+"provincie": "Gelderland",
+"xy": [
+51.98,
+5.911
+],
+"status": "aangevraagd",
+"gepubliceerd": "2025-12-18",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-552808.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "arnhem-koningsdag-jacobiberg-2025-12-17",
+"naam": "Koningsdag Jacobiberg",
+"soort": "Koningsdag",
+"kans": 2,
+"begin": "2025-12-18",
+"eind": "2025-12-18",
+"gemeente": "Arnhem",
+"plaats": "Arnhem",
+"provincie": "Gelderland",
+"xy": [
+51.98,
+5.911
+],
+"status": "aangevraagd",
+"gepubliceerd": "2025-12-18",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-552799.html",
 "gezien": [
 2025
 ],
@@ -12098,6 +11460,50 @@
 "tot": 0
 },
 {
+"id": "texel-rotary-santa-run-2025-12-20",
+"naam": "Rotary Santa Run",
+"soort": "Sport",
+"kans": 1,
+"begin": "2025-12-20",
+"eind": "2025-12-20",
+"gemeente": "Texel",
+"plaats": "Texel",
+"provincie": "Noord-Holland",
+"xy": [
+53.054,
+4.797
+],
+"status": "verleend",
+"gepubliceerd": "2025-12-19",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-553751.html",
+"gezien": [
+2025
+],
+"tot": 0
+},
+{
+"id": "utrecht-koningsdag-in-lrc-2025-12-17",
+"naam": "Koningsdag in LRC",
+"soort": "Koningsdag",
+"kans": 2,
+"begin": "2025-12-19",
+"eind": "2025-12-19",
+"gemeente": "Utrecht",
+"plaats": "Utrecht",
+"provincie": "Utrecht",
+"xy": [
+52.091,
+5.122
+],
+"status": "aangevraagd",
+"gepubliceerd": "2025-12-19",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-557565.html",
+"gezien": [
+2025
+],
+"tot": 0
+},
+{
 "id": "gulpen-wittem-carnaval-i-mechele-2026-02-14",
 "naam": "Carnaval i Mechele",
 "soort": "Carnaval",
@@ -12648,28 +12054,6 @@
 "tot": 0
 },
 {
-"id": "texel-halve-marathon-van-de-waal-2026-03-14",
-"naam": "Halve Marathon van De Waal",
-"soort": "Sport",
-"kans": 1,
-"begin": "2026-03-14",
-"eind": "2026-03-14",
-"gemeente": "Texel",
-"plaats": "Texel",
-"provincie": "Noord-Holland",
-"xy": [
-53.054,
-4.797
-],
-"status": "verleend",
-"gepubliceerd": "2026-01-19",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-22045.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
 "id": "goirle-avondvierdaagse-goirle-2025-12-19",
 "naam": "Avondvierdaagse (Goirle)",
 "soort": "Sport",
@@ -13066,6 +12450,28 @@
 "tot": 0
 },
 {
+"id": "maastricht-carnaval-nevenactiviteit-rumors-2026-02-16",
+"naam": "Carnaval NEVENACTIVITEIT Rumors",
+"soort": "Carnaval",
+"kans": 1,
+"begin": "2026-02-16",
+"eind": "2026-02-16",
+"gemeente": "Maastricht",
+"plaats": "Maastricht",
+"provincie": "Limburg",
+"xy": [
+50.848,
+5.689
+],
+"status": "aangevraagd",
+"gepubliceerd": "2025-12-22",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-560862.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
 "id": "dantumadiel-jaarwisseling-feest-2026-01-01",
 "naam": "Jaarwisseling feest",
 "soort": "Feest",
@@ -13198,28 +12604,6 @@
 "tot": 0
 },
 {
-"id": "maastricht-carnaval-nevenactiviteit-cafe-charlemagne-2025-12-22",
-"naam": "Carnaval NEVENACTIVITEIT Café Charlemagne",
-"soort": "Carnaval",
-"kans": 1,
-"begin": "2025-12-23",
-"eind": "2025-12-23",
-"gemeente": "Maastricht",
-"plaats": "Maastricht",
-"provincie": "Limburg",
-"xy": [
-50.848,
-5.689
-],
-"status": "aangevraagd",
-"gepubliceerd": "2025-12-23",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-564431.html",
-"gezien": [
-2025
-],
-"tot": 0
-},
-{
 "id": "maastricht-carnaval-nevenactiviteit-bar-oliva-2025-12-22",
 "naam": "Carnaval NEVENACTIVITEIT Bar Oliva",
 "soort": "Carnaval",
@@ -13258,28 +12642,6 @@
 "status": "aangevraagd",
 "gepubliceerd": "2025-12-22",
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-561820.html",
-"gezien": [
-2025
-],
-"tot": 0
-},
-{
-"id": "utrecht-koningsdag-vleuten-2025-12-22",
-"naam": "Koningsdag Vleuten",
-"soort": "Koningsdag",
-"kans": 2,
-"begin": "2025-12-23",
-"eind": "2025-12-23",
-"gemeente": "Utrecht",
-"plaats": "Vleuten",
-"provincie": "Utrecht",
-"xy": [
-52.106,
-5.015
-],
-"status": "aangevraagd",
-"gepubliceerd": "2025-12-23",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-564293.html",
 "gezien": [
 2025
 ],
@@ -13368,6 +12730,50 @@
 "status": "aangevraagd",
 "gepubliceerd": "2025-12-22",
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-561691.html",
+"gezien": [
+2025
+],
+"tot": 0
+},
+{
+"id": "maastricht-carnaval-nevenactiviteit-cafe-charlemagne-2025-12-22",
+"naam": "Carnaval NEVENACTIVITEIT Café Charlemagne",
+"soort": "Carnaval",
+"kans": 1,
+"begin": "2025-12-23",
+"eind": "2025-12-23",
+"gemeente": "Maastricht",
+"plaats": "Maastricht",
+"provincie": "Limburg",
+"xy": [
+50.848,
+5.689
+],
+"status": "aangevraagd",
+"gepubliceerd": "2025-12-23",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-564431.html",
+"gezien": [
+2025
+],
+"tot": 0
+},
+{
+"id": "utrecht-koningsdag-vleuten-2025-12-22",
+"naam": "Koningsdag Vleuten",
+"soort": "Koningsdag",
+"kans": 2,
+"begin": "2025-12-23",
+"eind": "2025-12-23",
+"gemeente": "Utrecht",
+"plaats": "Vleuten",
+"provincie": "Utrecht",
+"xy": [
+52.106,
+5.015
+],
+"status": "aangevraagd",
+"gepubliceerd": "2025-12-23",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-564293.html",
 "gezien": [
 2025
 ],
@@ -13744,28 +13150,6 @@
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-564421.html",
 "gezien": [
 2025
-],
-"tot": 0
-},
-{
-"id": "goirle-kindercarnaval-ghv-2026-02-15",
-"naam": "Kindercarnaval GHV",
-"soort": "Carnaval",
-"kans": 1,
-"begin": "2026-02-15",
-"eind": "2026-02-16",
-"gemeente": "Goirle",
-"plaats": "Goirle",
-"provincie": "Noord-Brabant",
-"xy": [
-51.521,
-5.067
-],
-"status": "verleend",
-"gepubliceerd": "2026-01-21",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-25221.html",
-"gezien": [
-2026
 ],
 "tot": 0
 },
@@ -14996,28 +14380,6 @@
 "tot": 0
 },
 {
-"id": "hardenberg-boekenmarkt-2026-07-11",
-"naam": "Boekenmarkt",
-"soort": "Markt",
-"kans": 1,
-"begin": "2026-07-11",
-"eind": "2026-07-11",
-"gemeente": "Hardenberg",
-"plaats": "Hardenberg",
-"provincie": "Overijssel",
-"xy": [
-52.576,
-6.619
-],
-"status": "verleend",
-"gepubliceerd": "2026-02-04",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-42534.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
 "id": "brunssum-koning-carnaval-te-houden-2025-12-24",
 "naam": "Koning Carnaval, te houden",
 "soort": "Carnaval",
@@ -15188,6 +14550,28 @@
 "status": "aangevraagd",
 "gepubliceerd": "2025-12-24",
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-567715.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "beuningen-carnavalsfeest-t-nuchtere-kalf-in-sporthal-dorpshuis-de-kloosterhof-2026-02-13",
+"naam": "Carnavalsfeest t Nuchtere Kalf in sporthal/dorpshuis De Kloosterhof",
+"soort": "Carnaval",
+"kans": 1,
+"begin": "2026-02-13",
+"eind": "2026-02-17",
+"gemeente": "Beuningen",
+"plaats": "Beuningen",
+"provincie": "Gelderland",
+"xy": [
+51.861,
+5.767
+],
+"status": "verleend",
+"gepubliceerd": "2025-12-29",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-572023.html",
 "gezien": [
 2026
 ],
@@ -15678,28 +15062,6 @@
 "tot": 0
 },
 {
-"id": "maasdriel-kermis-kerkdriel-2026-07-11",
-"naam": "Kermis Kerkdriel",
-"soort": "Kermis",
-"kans": 2,
-"begin": "2026-07-11",
-"eind": "2026-07-14",
-"gemeente": "Maasdriel",
-"plaats": "Kerkdriel",
-"provincie": "Gelderland",
-"xy": [
-51.772,
-5.335
-],
-"status": "aangevraagd",
-"gepubliceerd": "2026-02-16",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-69088.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
 "id": "beuningen-carnaval-tentfeest-2025-12-29",
 "naam": "Carnaval tentfeest",
 "soort": "Carnaval",
@@ -15870,6 +15232,28 @@
 "status": "aangevraagd",
 "gepubliceerd": "2025-12-29",
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-571534.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "breda-winterfeesten-teteringen-2026-01-09",
+"naam": "Winterfeesten Teteringen",
+"soort": "Feest",
+"kans": 1,
+"begin": "2026-01-11",
+"eind": "2026-01-11",
+"gemeente": "Breda",
+"plaats": "Teteringen",
+"provincie": "Noord-Brabant",
+"xy": [
+51.609,
+4.821
+],
+"status": "verleend",
+"gepubliceerd": "2025-12-30",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2025-572945.html",
 "gezien": [
 2026
 ],
@@ -17526,6 +16910,28 @@
 "tot": 2028
 },
 {
+"id": "breda-brrrewda-beerfest-2026-01-17",
+"naam": "Brrrewda Beerfest",
+"soort": "Feest",
+"kans": 1,
+"begin": "2026-01-17",
+"eind": "2026-01-17",
+"gemeente": "Breda",
+"plaats": "Breda",
+"provincie": "Noord-Brabant",
+"xy": [
+51.587,
+4.776
+],
+"status": "verleend",
+"gepubliceerd": "2026-01-08",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-6149.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
 "id": "katwijk-duin-strandloop-2026-01-24",
 "naam": "Duin-Strandloop",
 "soort": "Sport",
@@ -18274,28 +17680,6 @@
 "tot": 0
 },
 {
-"id": "leeuwarden-koningsdag-de-markies-2026-04-27",
-"naam": "Koningsdag De Markies",
-"soort": "Koningsdag",
-"kans": 2,
-"begin": "2026-04-27",
-"eind": "2026-04-27",
-"gemeente": "Leeuwarden",
-"plaats": "Leeuwarden",
-"provincie": "Friesland",
-"xy": [
-53.203,
-5.81
-],
-"status": "verleend",
-"gepubliceerd": "2026-02-03",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-47811.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
 "id": "dinkelland-kindercarnaval-2026-01-08",
 "naam": "Kindercarnaval",
 "soort": "Carnaval",
@@ -18312,28 +17696,6 @@
 "status": "aangevraagd",
 "gepubliceerd": "2026-01-08",
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-339.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
-"id": "dinkelland-kindercarnaval-2026-02-16",
-"naam": "Kindercarnaval",
-"soort": "Carnaval",
-"kans": 1,
-"begin": "2026-02-16",
-"eind": "2026-02-16",
-"gemeente": "Dinkelland",
-"plaats": "Rossum",
-"provincie": "Gelderland",
-"xy": [
-51.801,
-5.333
-],
-"status": "aangevraagd",
-"gepubliceerd": "2026-01-29",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-26380.html",
 "gezien": [
 2026
 ],
@@ -18488,50 +17850,6 @@
 "status": "aangevraagd",
 "gepubliceerd": "2026-01-09",
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-8495.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
-"id": "tilburg-vlooienmarkt-2026-03-02",
-"naam": "Vlooienmarkt",
-"soort": "Markt",
-"kans": 1,
-"begin": "2026-03-03",
-"eind": "2026-03-03",
-"gemeente": "Tilburg",
-"plaats": "Tilburg",
-"provincie": "Noord-Brabant",
-"xy": [
-51.556,
-5.091
-],
-"status": "aangevraagd",
-"gepubliceerd": "2026-01-13",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-12753.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
-"id": "tilburg-vlooienmarkt-2026-04-05",
-"naam": "Vlooienmarkt",
-"soort": "Markt",
-"kans": 1,
-"begin": "2026-04-06",
-"eind": "2026-04-06",
-"gemeente": "Tilburg",
-"plaats": "Tilburg",
-"provincie": "Noord-Brabant",
-"xy": [
-51.556,
-5.091
-],
-"status": "aangevraagd",
-"gepubliceerd": "2026-01-13",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-12753.html",
 "gezien": [
 2026
 ],
@@ -19330,6 +18648,72 @@
 "tot": 0
 },
 {
+"id": "arnhem-koningsdag-jacobiberg-2026-04-27",
+"naam": "Koningsdag Jacobiberg",
+"soort": "Koningsdag",
+"kans": 2,
+"begin": "2026-04-26",
+"eind": "2026-04-27",
+"gemeente": "Arnhem",
+"plaats": "Arnhem",
+"provincie": "Gelderland",
+"xy": [
+51.98,
+5.911
+],
+"status": "aangevraagd",
+"gepubliceerd": "2026-01-13",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-12410.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "tilburg-vlooienmarkt-2026-03-02",
+"naam": "Vlooienmarkt",
+"soort": "Markt",
+"kans": 1,
+"begin": "2026-03-03",
+"eind": "2026-03-03",
+"gemeente": "Tilburg",
+"plaats": "Tilburg",
+"provincie": "Noord-Brabant",
+"xy": [
+51.556,
+5.091
+],
+"status": "aangevraagd",
+"gepubliceerd": "2026-01-13",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-12753.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "tilburg-vlooienmarkt-2026-04-05",
+"naam": "Vlooienmarkt",
+"soort": "Markt",
+"kans": 1,
+"begin": "2026-04-06",
+"eind": "2026-04-06",
+"gemeente": "Tilburg",
+"plaats": "Tilburg",
+"provincie": "Noord-Brabant",
+"xy": [
+51.556,
+5.091
+],
+"status": "aangevraagd",
+"gepubliceerd": "2026-01-13",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-12753.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
 "id": "arnhem-koningsdag-2026-01-12",
 "naam": "Koningsdag",
 "soort": "Koningsdag",
@@ -19654,6 +19038,72 @@
 "status": "aangevraagd",
 "gepubliceerd": "2026-01-13",
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-7165.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "losser-evenement-carnaval-teylersplein-2026-02-14",
+"naam": "Carnaval Teylersplein",
+"soort": "Carnaval",
+"kans": 1,
+"begin": "2026-02-14",
+"eind": "2026-02-14",
+"gemeente": "Losser",
+"plaats": "Losser",
+"provincie": "Overijssel",
+"xy": [
+52.261,
+7.004
+],
+"status": "verleend",
+"gepubliceerd": "2026-01-14",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-15413.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "losser-evenement-carnaval-teylersplein-2026-02-17",
+"naam": "Carnaval Teylersplein",
+"soort": "Carnaval",
+"kans": 1,
+"begin": "2026-02-17",
+"eind": "2026-02-17",
+"gemeente": "Losser",
+"plaats": "Losser",
+"provincie": "Overijssel",
+"xy": [
+52.261,
+7.004
+],
+"status": "verleend",
+"gepubliceerd": "2026-01-14",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-15413.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "berkelland-carnaval-in-t-spieker-2026-02-13",
+"naam": "Carnaval in t Spieker",
+"soort": "Carnaval",
+"kans": 1,
+"begin": "2026-02-13",
+"eind": "2026-02-13",
+"gemeente": "Berkelland",
+"plaats": "Eibergen",
+"provincie": "Gelderland",
+"xy": [
+52.1,
+6.649
+],
+"status": "verleend",
+"gepubliceerd": "2026-01-14",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-7645.html",
 "gezien": [
 2026
 ],
@@ -20817,28 +20267,6 @@
 "tot": 0
 },
 {
-"id": "heerlen-snuffelmarkt-2026-01-14",
-"naam": "Snuffelmarkt",
-"soort": "Markt",
-"kans": 1,
-"begin": "2026-01-16",
-"eind": "2026-01-16",
-"gemeente": "Heerlen",
-"plaats": "Hoensbroek",
-"provincie": "Limburg",
-"xy": [
-50.924,
-5.925
-],
-"status": "aangevraagd",
-"gepubliceerd": "2026-01-16",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-18357.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
 "id": "heerlen-snuffelmarkt-2026-03-08",
 "naam": "Snuffelmarkt",
 "soort": "Markt",
@@ -20877,28 +20305,6 @@
 "status": "aangevraagd",
 "gepubliceerd": "2026-01-14",
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-11274.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
-"id": "dantumadiel-bouwvak-festival-2026-07-04",
-"naam": "Bouwvak Festival",
-"soort": "Festival",
-"kans": 2,
-"begin": "2026-07-04",
-"eind": "2026-07-04",
-"gemeente": "Dantumadiel",
-"plaats": "Damwâld",
-"provincie": "Friesland",
-"xy": [
-53.29,
-5.998
-],
-"status": "verleend",
-"gepubliceerd": "2026-06-03",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-257511.html",
 "gezien": [
 2026
 ],
@@ -20993,6 +20399,28 @@
 "tot": 0
 },
 {
+"id": "leeuwarden-mestfest-2026-03-13",
+"naam": "MestFest",
+"soort": "Feest",
+"kans": 1,
+"begin": "2026-03-13",
+"eind": "2026-03-15",
+"gemeente": "Leeuwarden",
+"plaats": "Warten",
+"provincie": "Friesland",
+"xy": [
+53.15,
+5.9
+],
+"status": "verleend",
+"gepubliceerd": "2026-01-15",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-17848.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
 "id": "borger-odoorn-najaarskermis-borger-2026-09-17",
 "naam": "Najaarskermis Borger",
 "soort": "Kermis",
@@ -21031,28 +20459,6 @@
 "status": "aangevraagd",
 "gepubliceerd": "2026-01-15",
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-16521.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
-"id": "wijk-bij-duurstede-carnavals-weekend-cv-de-briekneuters-2026-02-13",
-"naam": "Carnavals weekend CV de Briekneuters",
-"soort": "Carnaval",
-"kans": 1,
-"begin": "2026-02-15",
-"eind": "2026-02-15",
-"gemeente": "Wijk bij Duurstede",
-"plaats": "Cothen",
-"provincie": "Utrecht",
-"xy": [
-51.997,
-5.308
-],
-"status": "vervallen",
-"gepubliceerd": "2026-02-12",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-63431.html",
 "gezien": [
 2026
 ],
@@ -21301,28 +20707,6 @@
 "tot": 0
 },
 {
-"id": "steenbergen-kassenloop-steenbergen-2026-04-19",
-"naam": "Kassenloop Steenbergen",
-"soort": "Sport",
-"kans": 1,
-"begin": "2026-04-19",
-"eind": "2026-04-19",
-"gemeente": "Steenbergen",
-"plaats": "Steenbergen",
-"provincie": "Noord-Brabant",
-"xy": [
-51.584,
-4.319
-],
-"status": "verleend",
-"gepubliceerd": "2026-01-21",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-26381.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
 "id": "utrecht-oogstfeest-2026-01-15",
 "naam": "Oogstfeest",
 "soort": "Feest",
@@ -21506,28 +20890,6 @@
 "status": "verleend",
 "gepubliceerd": "2026-01-15",
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-16319.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
-"id": "delft-blues-festival-2026-03-01",
-"naam": "Blues Festival",
-"soort": "Festival",
-"kans": 2,
-"begin": "2026-02-27",
-"eind": "2026-03-01",
-"gemeente": "Delft",
-"plaats": "Delft",
-"provincie": "Zuid-Holland",
-"xy": [
-52.007,
-4.356
-],
-"status": "verleend",
-"gepubliceerd": "2026-02-12",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-61126.html",
 "gezien": [
 2026
 ],
@@ -21726,6 +21088,94 @@
 "status": "aangevraagd",
 "gepubliceerd": "2026-01-15",
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-16074.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "goirle-carnaval-2026-02-13",
+"naam": "Carnaval",
+"soort": "Carnaval",
+"kans": 1,
+"begin": "2026-02-13",
+"eind": "2026-02-16",
+"gemeente": "Goirle",
+"plaats": "Goirle",
+"provincie": "Noord-Brabant",
+"xy": [
+51.521,
+5.067
+],
+"status": "verleend",
+"gepubliceerd": "2026-01-16",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-19794.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "apeldoorn-waterloopleinmarkt-2026-06-06",
+"naam": "Waterloopleinmarkt",
+"soort": "Markt",
+"kans": 2,
+"begin": "2026-06-06",
+"eind": "2026-06-06",
+"gemeente": "Apeldoorn",
+"plaats": "Ugchelen",
+"provincie": "Gelderland",
+"xy": [
+52.185,
+5.932
+],
+"status": "aangevraagd",
+"gepubliceerd": "2026-01-16",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-19927.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "utrecht-koningsdag-in-lrc-2026-04-27",
+"naam": "Koningsdag in LRC",
+"soort": "Koningsdag",
+"kans": 2,
+"begin": "2026-04-27",
+"eind": "2026-04-27",
+"gemeente": "Utrecht",
+"plaats": "Utrecht",
+"provincie": "Utrecht",
+"xy": [
+52.091,
+5.122
+],
+"status": "aangevraagd",
+"gepubliceerd": "2026-01-16",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-19672.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "heerlen-snuffelmarkt-2026-01-14",
+"naam": "Snuffelmarkt",
+"soort": "Markt",
+"kans": 1,
+"begin": "2026-01-16",
+"eind": "2026-01-16",
+"gemeente": "Heerlen",
+"plaats": "Hoensbroek",
+"provincie": "Limburg",
+"xy": [
+50.924,
+5.925
+],
+"status": "aangevraagd",
+"gepubliceerd": "2026-01-16",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-18357.html",
 "gezien": [
 2026
 ],
@@ -22546,28 +21996,6 @@
 "tot": 0
 },
 {
-"id": "tilburg-roadburn-festivalcamping-2026-04-15",
-"naam": "Roadburn festivalcamping",
-"soort": "Festival",
-"kans": 2,
-"begin": "2026-04-19",
-"eind": "2026-04-19",
-"gemeente": "Tilburg",
-"plaats": "Tilburg",
-"provincie": "Noord-Brabant",
-"xy": [
-51.556,
-5.091
-],
-"status": "aangevraagd",
-"gepubliceerd": "2026-01-23",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-29673.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
 "id": "heerlen-braderie-hoensbroek-2026-01-16",
 "naam": "Braderie Hoensbroek",
 "soort": "Markt",
@@ -22832,22 +22260,66 @@
 "tot": 0
 },
 {
-"id": "s-hertogenbosch-activiteiten-koningsdag-2026-04-27",
-"naam": "Activiteiten Koningsdag",
-"soort": "Koningsdag",
-"kans": 2,
-"begin": "2026-04-27",
-"eind": "2026-04-27",
-"gemeente": "'s-Hertogenbosch",
-"plaats": "'s-Hertogenbosch",
+"id": "oss-carnaval-op-de-singel-2026-02-14",
+"naam": "Carnaval",
+"soort": "Carnaval",
+"kans": 1,
+"begin": "2026-02-14",
+"eind": "2026-02-14",
+"gemeente": "Oss",
+"plaats": "Berghem",
 "provincie": "Noord-Brabant",
 "xy": [
-51.699,
-5.304
+51.77,
+5.568
 ],
 "status": "aangevraagd",
-"gepubliceerd": "2026-02-06",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-50912.html",
+"gepubliceerd": "2026-01-19",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-22246.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "berkelland-schuur-feest-bie-dibbelink-2026-03-07",
+"naam": "Schuur)feest bie Dibbelink",
+"soort": "Feest",
+"kans": 1,
+"begin": "2026-03-07",
+"eind": "2026-03-08",
+"gemeente": "Berkelland",
+"plaats": "Geesteren",
+"provincie": "Gelderland",
+"xy": [
+52.139,
+6.526
+],
+"status": "verleend",
+"gepubliceerd": "2026-01-19",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-176.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "texel-halve-marathon-van-de-waal-2026-03-14",
+"naam": "Halve Marathon van De Waal",
+"soort": "Sport",
+"kans": 1,
+"begin": "2026-03-14",
+"eind": "2026-03-14",
+"gemeente": "Texel",
+"plaats": "Texel",
+"provincie": "Noord-Holland",
+"xy": [
+53.054,
+4.797
+],
+"status": "verleend",
+"gepubliceerd": "2026-01-19",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-22045.html",
 "gezien": [
 2026
 ],
@@ -24086,50 +23558,6 @@
 "tot": 0
 },
 {
-"id": "rotterdam-openlucht-vlooienmarkt-2026-02-27",
-"naam": "Openlucht Vlooienmarkt",
-"soort": "Markt",
-"kans": 1,
-"begin": "2026-03-01",
-"eind": "2026-03-01",
-"gemeente": "Rotterdam",
-"plaats": "Rotterdam",
-"provincie": "Zuid-Holland",
-"xy": [
-51.922,
-4.479
-],
-"status": "verleend",
-"gepubliceerd": "2026-02-13",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-67990.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
-"id": "rotterdam-openlucht-vlooienmarkt-2026-03-15",
-"naam": "Openlucht Vlooienmarkt",
-"soort": "Markt",
-"kans": 1,
-"begin": "2026-03-13",
-"eind": "2026-03-13",
-"gemeente": "Rotterdam",
-"plaats": "Rotterdam",
-"provincie": "Zuid-Holland",
-"xy": [
-51.922,
-4.479
-],
-"status": "verleend",
-"gepubliceerd": "2026-02-03",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-47522.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
 "id": "oldebroek-oranjefeest-wezep-2026-01-20",
 "naam": "Oranjefeest Wezep",
 "soort": "Koningsdag",
@@ -24168,6 +23596,138 @@
 "status": "aangevraagd",
 "gepubliceerd": "2026-01-20",
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-21063.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "brunssum-de-parelloop-te-houden-2026-03-22",
+"naam": "Parelloop, te houden",
+"soort": "Sport",
+"kans": 1,
+"begin": "2026-03-22",
+"eind": "2026-03-22",
+"gemeente": "Brunssum",
+"plaats": "Brunssum",
+"provincie": "Limburg",
+"xy": [
+50.947,
+5.971
+],
+"status": "aangevraagd",
+"gepubliceerd": "2026-01-21",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-19701.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "berkelland-oranjemarkt-2026-04-27",
+"naam": "Oranjemarkt",
+"soort": "Markt",
+"kans": 2,
+"begin": "2026-04-27",
+"eind": "2026-04-27",
+"gemeente": "Berkelland",
+"plaats": "Eibergen",
+"provincie": "Gelderland",
+"xy": [
+52.1,
+6.649
+],
+"status": "verleend",
+"gepubliceerd": "2026-01-21",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-17060.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "berkelland-tijdrit-van-wielrennerswedstrijd-olympia-s-tour-2026-03-26",
+"naam": "Tijdrit van wielrennerswedstrijd Olympia's Tour",
+"soort": "Sport",
+"kans": 1,
+"begin": "2026-03-26",
+"eind": "2026-03-26",
+"gemeente": "Berkelland",
+"plaats": "Beltrum",
+"provincie": "Gelderland",
+"xy": [
+52.067,
+6.564
+],
+"status": "verleend",
+"gepubliceerd": "2026-01-21",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-17613.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "berkelland-oktoberfest-in-maart-2026-03-14",
+"naam": "Oktoberfest in maart",
+"soort": "Feest",
+"kans": 2,
+"begin": "2026-03-14",
+"eind": "2026-03-14",
+"gemeente": "Berkelland",
+"plaats": "Beltrum",
+"provincie": "Gelderland",
+"xy": [
+52.067,
+6.564
+],
+"status": "verleend",
+"gepubliceerd": "2026-01-21",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-17698.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "goirle-kindercarnaval-ghv-2026-02-15",
+"naam": "Kindercarnaval GHV",
+"soort": "Carnaval",
+"kans": 1,
+"begin": "2026-02-15",
+"eind": "2026-02-16",
+"gemeente": "Goirle",
+"plaats": "Goirle",
+"provincie": "Noord-Brabant",
+"xy": [
+51.521,
+5.067
+],
+"status": "verleend",
+"gepubliceerd": "2026-01-21",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-25221.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "steenbergen-kassenloop-steenbergen-2026-04-19",
+"naam": "Kassenloop Steenbergen",
+"soort": "Sport",
+"kans": 1,
+"begin": "2026-04-19",
+"eind": "2026-04-19",
+"gemeente": "Steenbergen",
+"plaats": "Steenbergen",
+"provincie": "Noord-Brabant",
+"xy": [
+51.584,
+4.319
+],
+"status": "verleend",
+"gepubliceerd": "2026-01-21",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-26381.html",
 "gezien": [
 2026
 ],
@@ -24834,28 +24394,6 @@
 "tot": 0
 },
 {
-"id": "hardenberg-speciaalbierfestival-hardenberg-2026-06-13",
-"naam": "Speciaalbierfestival Hardenberg",
-"soort": "Foodfestival",
-"kans": 3,
-"begin": "2026-06-13",
-"eind": "2026-06-13",
-"gemeente": "Hardenberg",
-"plaats": "Hardenberg",
-"provincie": "Overijssel",
-"xy": [
-52.576,
-6.619
-],
-"status": "verleend",
-"gepubliceerd": "2026-02-04",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-42562.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
 "id": "brunssum-veiligheidsmarkt-te-houden-2026-01-21",
 "naam": "Veiligheidsmarkt, te houden",
 "soort": "Markt",
@@ -25252,6 +24790,28 @@
 "tot": 0
 },
 {
+"id": "hengelo-koningsnacht-en-dag-bij-daantjes-oald-hengel-2026-04-26",
+"naam": "Koningsnacht en - dag bij Daantjes Oald Hengel",
+"soort": "Koningsdag",
+"kans": 2,
+"begin": "2026-04-26",
+"eind": "2026-04-27",
+"gemeente": "Hengelo",
+"plaats": "Hengelo",
+"provincie": "Overijssel",
+"xy": [
+52.266,
+6.793
+],
+"status": "aangevraagd",
+"gepubliceerd": "2026-01-22",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-27159.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
 "id": "katwijk-koopjesmarkt-katwijk-centrum-2026-02-07",
 "naam": "Koopjesmarkt Katwijk Centrum",
 "soort": "Markt",
@@ -25560,28 +25120,6 @@
 "tot": 0
 },
 {
-"id": "breda-avondvierdaagse-teteringen-2026-06-02",
-"naam": "Avondvierdaagse Teteringen",
-"soort": "Sport",
-"kans": 1,
-"begin": "2026-06-02",
-"eind": "2026-06-05",
-"gemeente": "Breda",
-"plaats": "Teteringen",
-"provincie": "Noord-Brabant",
-"xy": [
-51.609,
-4.821
-],
-"status": "aangevraagd",
-"gepubliceerd": "2026-02-13",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-68204.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
 "id": "eindhoven-feel-good-market-2026-01-22",
 "naam": "Feel Good Market",
 "soort": "Markt",
@@ -25752,50 +25290,6 @@
 "status": "verleend",
 "gepubliceerd": "2026-01-22",
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-27557.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
-"id": "steenbergen-koningsdag-2026-01-22",
-"naam": "Koningsdag",
-"soort": "Koningsdag",
-"kans": 2,
-"begin": "2026-01-23",
-"eind": "2026-01-23",
-"gemeente": "Steenbergen",
-"plaats": "Nieuw-Vossemeer",
-"provincie": "Noord-Brabant",
-"xy": [
-51.59,
-4.218
-],
-"status": "aangevraagd",
-"gepubliceerd": "2026-01-23",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-29876.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
-"id": "steenbergen-koningsdag-2026-04-27",
-"naam": "Koningsdag",
-"soort": "Koningsdag",
-"kans": 2,
-"begin": "2026-04-27",
-"eind": "2026-04-27",
-"gemeente": "Steenbergen",
-"plaats": "Nieuw-Vossemeer",
-"provincie": "Noord-Brabant",
-"xy": [
-51.59,
-4.218
-],
-"status": "verleend",
-"gepubliceerd": "2026-04-15",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-174433.html",
 "gezien": [
 2026
 ],
@@ -26000,28 +25494,6 @@
 "tot": 0
 },
 {
-"id": "hengelo-koningsdag-bij-stravinsky-2026-04-27",
-"naam": "Koningsdag bij Stravinsky",
-"soort": "Koningsdag",
-"kans": 2,
-"begin": "2026-04-27",
-"eind": "2026-04-27",
-"gemeente": "Hengelo",
-"plaats": "Hengelo",
-"provincie": "Overijssel",
-"xy": [
-52.266,
-6.793
-],
-"status": "aangevraagd",
-"gepubliceerd": "2026-02-05",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-53115.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
 "id": "steenbergen-september-kermis-dinteloord-2026-01-22",
 "naam": "September kermis Dinteloord",
 "soort": "Kermis",
@@ -26044,28 +25516,6 @@
 "tot": 0
 },
 {
-"id": "steenbergen-september-kermis-dinteloord-2026-09-23",
-"naam": "September kermis Dinteloord",
-"soort": "Kermis",
-"kans": 2,
-"begin": "2026-09-25",
-"eind": "2026-09-28",
-"gemeente": "Steenbergen",
-"plaats": "Dinteloord",
-"provincie": "Noord-Brabant",
-"xy": [
-51.635,
-4.369
-],
-"status": "verleend",
-"gepubliceerd": "2026-08-19",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-391929.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
 "id": "dronten-dance-village-kids-in-winkelcentrum-suydersee-2026-01-22",
 "naam": "Dance Village Kids in Winkelcentrum Suydersee",
 "soort": "Festival",
@@ -26082,28 +25532,6 @@
 "status": "aangevraagd",
 "gepubliceerd": "2026-01-22",
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-28646.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
-"id": "dronten-dance-village-kids-in-winkelcentrum-suydersee-2026-05-16",
-"naam": "Dance Village Kids in Winkelcentrum Suydersee",
-"soort": "Festival",
-"kans": 2,
-"begin": "2026-05-16",
-"eind": "2026-05-16",
-"gemeente": "Dronten",
-"plaats": "Dronten",
-"provincie": "Flevoland",
-"xy": [
-52.525,
-5.718
-],
-"status": "verleend",
-"gepubliceerd": "2026-03-31",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-151109.html",
 "gezien": [
 2026
 ],
@@ -26148,28 +25576,6 @@
 "status": "aangevraagd",
 "gepubliceerd": "2026-01-22",
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-27989.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
-"id": "wijk-bij-duurstede-zomeravond-buitenconcert-2026-07-14",
-"naam": "Zomeravond buitenconcert",
-"soort": "Festival",
-"kans": 1,
-"begin": "2026-07-14",
-"eind": "2026-07-14",
-"gemeente": "Wijk bij Duurstede",
-"plaats": "Wijk bij Duurstede",
-"provincie": "Utrecht",
-"xy": [
-51.974,
-5.342
-],
-"status": "aangevraagd",
-"gepubliceerd": "2026-02-05",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-51954.html",
 "gezien": [
 2026
 ],
@@ -26236,6 +25642,50 @@
 "status": "verleend",
 "gepubliceerd": "2026-01-22",
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-27306.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "tilburg-roadburn-festivalcamping-2026-04-15",
+"naam": "Roadburn festivalcamping",
+"soort": "Festival",
+"kans": 2,
+"begin": "2026-04-17",
+"eind": "2026-04-17",
+"gemeente": "Tilburg",
+"plaats": "Tilburg",
+"provincie": "Noord-Brabant",
+"xy": [
+51.556,
+5.091
+],
+"status": "aangevraagd",
+"gepubliceerd": "2026-01-23",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-29673.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "steenbergen-koningsdag-2026-01-22",
+"naam": "Koningsdag",
+"soort": "Koningsdag",
+"kans": 2,
+"begin": "2026-01-23",
+"eind": "2026-01-23",
+"gemeente": "Steenbergen",
+"plaats": "Nieuw-Vossemeer",
+"provincie": "Noord-Brabant",
+"xy": [
+51.59,
+4.218
+],
+"status": "aangevraagd",
+"gepubliceerd": "2026-01-23",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-29876.html",
 "gezien": [
 2026
 ],
@@ -26572,28 +26022,6 @@
 "tot": 0
 },
 {
-"id": "tilburg-roadburn-festival-2026-04-15",
-"naam": "Roadburn Festival",
-"soort": "Festival",
-"kans": 2,
-"begin": "2026-04-17",
-"eind": "2026-04-17",
-"gemeente": "Tilburg",
-"plaats": "Tilburg",
-"provincie": "Noord-Brabant",
-"xy": [
-51.556,
-5.091
-],
-"status": "aangevraagd",
-"gepubliceerd": "2026-01-23",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-29673.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
 "id": "eemsdelta-koningsdag-delfzijl-2026-01-23",
 "naam": "Koningsdag Delfzijl",
 "soort": "Koningsdag",
@@ -26902,28 +26330,6 @@
 "tot": 0
 },
 {
-"id": "breda-538-koningsnacht-en-koningsdag-2026-04-26",
-"naam": "538 Koningsnacht en Koningsdag",
-"soort": "Koningsdag",
-"kans": 2,
-"begin": "2026-04-27",
-"eind": "2026-04-27",
-"gemeente": "Breda",
-"plaats": "Breda",
-"provincie": "Noord-Brabant",
-"xy": [
-51.587,
-4.776
-],
-"status": "aangevraagd",
-"gepubliceerd": "2026-02-13",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-67067.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
 "id": "tilburg-braderie-snuffelmarkt-2026-01-26",
 "naam": "Braderie/snuffelmarkt",
 "soort": "Markt",
@@ -27210,28 +26616,6 @@
 "tot": 0
 },
 {
-"id": "krimpenerwaard-stolwijk-2026-06-20",
-"naam": "Stolwijk",
-"soort": "Feest",
-"kans": 1,
-"begin": "2026-06-20",
-"eind": "2026-06-20",
-"gemeente": "Krimpenerwaard",
-"plaats": "Stolwijk",
-"provincie": "Zuid-Holland",
-"xy": [
-51.972,
-4.774
-],
-"status": "aangevraagd",
-"gepubliceerd": "2026-02-13",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-67198.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
 "id": "zwolle-kingdance-dance4liberation-2026-01-26",
 "naam": "Kingdance / Dance4Liberation",
 "soort": "Festival",
@@ -27292,6 +26676,28 @@
 "status": "aangevraagd",
 "gepubliceerd": "2026-01-26",
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-33157.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "breda-carnaval-in-t-aogje-2026-02-13",
+"naam": "Carnaval in t Aogje",
+"soort": "Carnaval",
+"kans": 1,
+"begin": "2026-02-17",
+"eind": "2026-02-17",
+"gemeente": "Breda",
+"plaats": "Breda",
+"provincie": "Noord-Brabant",
+"xy": [
+51.587,
+4.776
+],
+"status": "verleend",
+"gepubliceerd": "2026-01-27",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-35872.html",
 "gezien": [
 2026
 ],
@@ -27518,28 +26924,6 @@
 "tot": 0
 },
 {
-"id": "rotterdam-openlucht-vlooienmarkt-2026-01-27",
-"naam": "Openlucht vlooienmarkt",
-"soort": "Markt",
-"kans": 1,
-"begin": "2026-01-29",
-"eind": "2026-01-29",
-"gemeente": "Rotterdam",
-"plaats": "Rotterdam",
-"provincie": "Zuid-Holland",
-"xy": [
-51.922,
-4.479
-],
-"status": "verleend",
-"gepubliceerd": "2026-01-29",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-39542.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
 "id": "rotterdam-openlucht-vlooienmarkt-2026-03-05",
 "naam": "Openlucht vlooienmarkt",
 "soort": "Markt",
@@ -27556,28 +26940,6 @@
 "status": "verleend",
 "gepubliceerd": "2026-01-27",
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-32347.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
-"id": "rotterdam-openlucht-vlooienmarkt-2026-03-08",
-"naam": "Openlucht vlooienmarkt",
-"soort": "Markt",
-"kans": 1,
-"begin": "2026-03-10",
-"eind": "2026-03-10",
-"gemeente": "Rotterdam",
-"plaats": "Rotterdam",
-"provincie": "Zuid-Holland",
-"xy": [
-51.922,
-4.479
-],
-"status": "verleend",
-"gepubliceerd": "2026-01-29",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-39542.html",
 "gezien": [
 2026
 ],
@@ -27688,28 +27050,6 @@
 "status": "aangevraagd",
 "gepubliceerd": "2026-01-27",
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-35194.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
-"id": "rotterdam-luikse-markt-visserijplein-2026-01-27",
-"naam": "Luikse markt visserijplein",
-"soort": "Markt",
-"kans": 2,
-"begin": "2026-01-29",
-"eind": "2026-01-29",
-"gemeente": "Rotterdam",
-"plaats": "Rotterdam",
-"provincie": "Zuid-Holland",
-"xy": [
-51.922,
-4.479
-],
-"status": "verleend",
-"gepubliceerd": "2026-01-29",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-40367.html",
 "gezien": [
 2026
 ],
@@ -27830,8 +27170,8 @@
 "naam": "Carnavalsactiviteiten van de BAK Prinsenbeek",
 "soort": "Carnaval",
 "kans": 1,
-"begin": "2026-02-17",
-"eind": "2026-02-17",
+"begin": "2026-02-16",
+"eind": "2026-02-16",
 "gemeente": "Breda",
 "plaats": "Prinsenbeek",
 "provincie": "Noord-Brabant",
@@ -27840,30 +27180,8 @@
 4.713
 ],
 "status": "verleend",
-"gepubliceerd": "2026-01-27",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-35340.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
-"id": "rotterdam-snuffelmarkt-2026-01-27",
-"naam": "Snuffelmarkt",
-"soort": "Markt",
-"kans": 1,
-"begin": "2026-01-29",
-"eind": "2026-01-29",
-"gemeente": "Rotterdam",
-"plaats": "Rotterdam",
-"provincie": "Zuid-Holland",
-"xy": [
-51.922,
-4.479
-],
-"status": "verleend",
-"gepubliceerd": "2026-01-29",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-39485.html",
+"gepubliceerd": "2026-02-02",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-45987.html",
 "gezien": [
 2026
 ],
@@ -28150,28 +27468,6 @@
 "status": "aangevraagd",
 "gepubliceerd": "2026-01-27",
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-34889.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
-"id": "woudenberg-triumph-connect-tour-deels-door-woudenberg-2026-06-13",
-"naam": "Triumph Connect Tour deels door Woudenberg",
-"soort": "Feest",
-"kans": 1,
-"begin": "2026-06-13",
-"eind": "2026-06-13",
-"gemeente": "Woudenberg",
-"plaats": "Woudenberg",
-"provincie": "Utrecht",
-"xy": [
-52.081,
-5.417
-],
-"status": "aangevraagd",
-"gepubliceerd": "2026-02-10",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-60022.html",
 "gezien": [
 2026
 ],
@@ -28904,28 +28200,6 @@
 "tot": 0
 },
 {
-"id": "gilze-en-rijen-carnaval-dringersgat-2026-02-14",
-"naam": "Carnaval Dringersgat",
-"soort": "Carnaval",
-"kans": 1,
-"begin": "2026-02-17",
-"eind": "2026-02-17",
-"gemeente": "Gilze en Rijen",
-"plaats": "Gilze",
-"provincie": "Noord-Brabant",
-"xy": [
-51.544,
-4.94
-],
-"status": "verleend",
-"gepubliceerd": "2026-02-06",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-54775.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
 "id": "breda-carnaval-bosuilendorp-2026-01-28",
 "naam": "Carnaval Bosuilendorp",
 "soort": "Carnaval",
@@ -29052,28 +28326,6 @@
 "status": "aangevraagd",
 "gepubliceerd": "2026-01-28",
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-37939.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
-"id": "steenbergen-steenbergen-live-hashtag-festival-2026-05-22",
-"naam": "Steenbergen Live & Hashtag Festival",
-"soort": "Festival",
-"kans": 2,
-"begin": "2026-05-22",
-"eind": "2026-05-22",
-"gemeente": "Steenbergen",
-"plaats": "Steenbergen",
-"provincie": "Noord-Brabant",
-"xy": [
-51.584,
-4.319
-],
-"status": "verleend",
-"gepubliceerd": "2026-03-19",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-128630.html",
 "gezien": [
 2026
 ],
@@ -29278,28 +28530,6 @@
 "tot": 0
 },
 {
-"id": "hilversum-koningsdag-cafe-bravour-s-2026-04-27",
-"naam": "Koningsdag Café Bravour's",
-"soort": "Koningsdag",
-"kans": 2,
-"begin": "2026-04-27",
-"eind": "2026-04-27",
-"gemeente": "Hilversum",
-"plaats": "Hilversum",
-"provincie": "Noord-Holland",
-"xy": [
-52.223,
-5.176
-],
-"status": "aangevraagd",
-"gepubliceerd": "2026-02-11",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-62332.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
 "id": "hardenberg-rommelmarkt-2026-01-28",
 "naam": "Rommelmarkt",
 "soort": "Markt",
@@ -29404,50 +28634,6 @@
 "status": "aangevraagd",
 "gepubliceerd": "2026-01-28",
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-37896.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
-"id": "rotterdam-luikse-markt-rommelmarkt-2026-03-09",
-"naam": "Luikse markt / rommelmarkt",
-"soort": "Markt",
-"kans": 2,
-"begin": "2026-03-10",
-"eind": "2026-03-10",
-"gemeente": "Rotterdam",
-"plaats": "Rotterdam",
-"provincie": "Zuid-Holland",
-"xy": [
-51.922,
-4.479
-],
-"status": "verleend",
-"gepubliceerd": "2026-01-29",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-40367.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
-"id": "rotterdam-luikse-markt-rommelmarkt-2026-06-21",
-"naam": "Luikse markt / rommelmarkt",
-"soort": "Markt",
-"kans": 2,
-"begin": "2026-06-21",
-"eind": "2026-06-21",
-"gemeente": "Rotterdam",
-"plaats": "Rotterdam",
-"provincie": "Zuid-Holland",
-"xy": [
-51.922,
-4.479
-],
-"status": "aangevraagd",
-"gepubliceerd": "2026-02-03",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-45072.html",
 "gezien": [
 2026
 ],
@@ -29564,28 +28750,6 @@
 "tot": 0
 },
 {
-"id": "dantumadiel-lente-braderie-en-muziek-avond-2026-04-10",
-"naam": "Lente braderie en muziek avond",
-"soort": "Markt",
-"kans": 2,
-"begin": "2026-04-11",
-"eind": "2026-04-11",
-"gemeente": "Dantumadiel",
-"plaats": "Damwâld",
-"provincie": "Friesland",
-"xy": [
-53.29,
-5.998
-],
-"status": "verleend",
-"gepubliceerd": "2026-04-01",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-140639.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
 "id": "hilversum-koningskermis-2026-01-28",
 "naam": "Koningskermis",
 "soort": "Kermis",
@@ -29624,6 +28788,160 @@
 "status": "aangevraagd",
 "gepubliceerd": "2026-01-28",
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-37878.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "maastricht-carnaval-fretz-nevenactiviteit-2026-02-13",
+"naam": "Carnaval Fretz Nevenactiviteit",
+"soort": "Carnaval",
+"kans": 1,
+"begin": "2026-02-13",
+"eind": "2026-02-17",
+"gemeente": "Maastricht",
+"plaats": "Maastricht",
+"provincie": "Limburg",
+"xy": [
+50.848,
+5.689
+],
+"status": "aangevraagd",
+"gepubliceerd": "2026-01-29",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-40645.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "dinkelland-kindercarnaval-2026-02-16",
+"naam": "Kindercarnaval",
+"soort": "Carnaval",
+"kans": 1,
+"begin": "2026-02-16",
+"eind": "2026-02-16",
+"gemeente": "Dinkelland",
+"plaats": "Rossum",
+"provincie": "Gelderland",
+"xy": [
+51.801,
+5.333
+],
+"status": "aangevraagd",
+"gepubliceerd": "2026-01-29",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-26380.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "rotterdam-openlucht-vlooienmarkt-2026-01-27",
+"naam": "Openlucht vlooienmarkt",
+"soort": "Markt",
+"kans": 1,
+"begin": "2026-01-29",
+"eind": "2026-01-29",
+"gemeente": "Rotterdam",
+"plaats": "Rotterdam",
+"provincie": "Zuid-Holland",
+"xy": [
+51.922,
+4.479
+],
+"status": "verleend",
+"gepubliceerd": "2026-01-29",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-39542.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "rotterdam-openlucht-vlooienmarkt-2026-03-08",
+"naam": "Openlucht vlooienmarkt",
+"soort": "Markt",
+"kans": 1,
+"begin": "2026-03-10",
+"eind": "2026-03-10",
+"gemeente": "Rotterdam",
+"plaats": "Rotterdam",
+"provincie": "Zuid-Holland",
+"xy": [
+51.922,
+4.479
+],
+"status": "verleend",
+"gepubliceerd": "2026-01-29",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-39542.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "rotterdam-luikse-markt-visserijplein-2026-01-27",
+"naam": "Luikse markt visserijplein",
+"soort": "Markt",
+"kans": 2,
+"begin": "2026-01-29",
+"eind": "2026-01-29",
+"gemeente": "Rotterdam",
+"plaats": "Rotterdam",
+"provincie": "Zuid-Holland",
+"xy": [
+51.922,
+4.479
+],
+"status": "verleend",
+"gepubliceerd": "2026-01-29",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-40367.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "rotterdam-snuffelmarkt-2026-01-27",
+"naam": "Snuffelmarkt",
+"soort": "Markt",
+"kans": 1,
+"begin": "2026-01-29",
+"eind": "2026-01-29",
+"gemeente": "Rotterdam",
+"plaats": "Rotterdam",
+"provincie": "Zuid-Holland",
+"xy": [
+51.922,
+4.479
+],
+"status": "verleend",
+"gepubliceerd": "2026-01-29",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-39485.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "rotterdam-luikse-markt-rommelmarkt-2026-03-09",
+"naam": "Luikse markt / rommelmarkt",
+"soort": "Markt",
+"kans": 1,
+"begin": "2026-03-10",
+"eind": "2026-03-10",
+"gemeente": "Rotterdam",
+"plaats": "Rotterdam",
+"provincie": "Zuid-Holland",
+"xy": [
+51.922,
+4.479
+],
+"status": "verleend",
+"gepubliceerd": "2026-01-29",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-40367.html",
 "gezien": [
 2026
 ],
@@ -30928,6 +30246,28 @@
 "tot": 0
 },
 {
+"id": "oss-saluutschoten-i-v-m-koningsdag-2026-04-27",
+"naam": "Saluutschoten i.v.m. koningsdag",
+"soort": "Koningsdag",
+"kans": 2,
+"begin": "2026-04-27",
+"eind": "2026-04-27",
+"gemeente": "Oss",
+"plaats": "Megen",
+"provincie": "Noord-Brabant",
+"xy": [
+51.822,
+5.562
+],
+"status": "aangevraagd",
+"gepubliceerd": "2026-01-30",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-42703.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
 "id": "zevenaar-tc-de-liemers-reichswald-classic-gravel-ride-2026-04-19",
 "naam": "TC de Liemers Reichswald Classic & Gravel Ride",
 "soort": "Sport",
@@ -31274,28 +30614,6 @@
 "status": "verleend",
 "gepubliceerd": "2026-01-30",
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-42839.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
-"id": "rotterdam-kids-kermis-keizerswaard-2026-02-20",
-"naam": "Kids Kermis Keizerswaard",
-"soort": "Kermis",
-"kans": 2,
-"begin": "2026-02-27",
-"eind": "2026-02-27",
-"gemeente": "Rotterdam",
-"plaats": "Rotterdam",
-"provincie": "Zuid-Holland",
-"xy": [
-51.922,
-4.479
-],
-"status": "verleend",
-"gepubliceerd": "2026-02-06",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-55196.html",
 "gezien": [
 2026
 ],
@@ -31918,6 +31236,28 @@
 "tot": 0
 },
 {
+"id": "maastricht-carnaval-raamverkoop-petit-cafe-moriaan-2026-02-13",
+"naam": "Carnaval Raamverkoop Petit Café Moriaan",
+"soort": "Carnaval",
+"kans": 1,
+"begin": "2026-02-15",
+"eind": "2026-02-17",
+"gemeente": "Maastricht",
+"plaats": "Maastricht",
+"provincie": "Limburg",
+"xy": [
+50.848,
+5.689
+],
+"status": "aangevraagd",
+"gepubliceerd": "2026-02-02",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-45881.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
 "id": "midden-drenthe-tentfeest-zoepstreek-2026-03-27",
 "naam": "Tentfeest Zoepstreek",
 "soort": "Feest",
@@ -32226,28 +31566,6 @@
 "tot": 0
 },
 {
-"id": "gouda-singelloop-gouda-2026datum-evenement-2026-09-05",
-"naam": "Singelloop Gouda 2026Datum evenement",
-"soort": "Sport",
-"kans": 1,
-"begin": "2026-09-05",
-"eind": "2026-09-06",
-"gemeente": "Gouda",
-"plaats": "Gouda",
-"provincie": "Zuid-Holland",
-"xy": [
-52.017,
-4.708
-],
-"status": "verleend",
-"gepubliceerd": "2026-08-28",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-405608.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
 "id": "vlissingen-duinloop-maf-esmara-2026-02-02",
 "naam": "Duinloop MAF Esmara",
 "soort": "Sport",
@@ -32308,28 +31626,6 @@
 "status": "aangevraagd",
 "gepubliceerd": "2026-02-02",
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-45689.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
-"id": "breda-carnavalsactiviteiten-2026-02-02",
-"naam": "Carnavalsactiviteiten",
-"soort": "Carnaval",
-"kans": 1,
-"begin": "2026-02-03",
-"eind": "2026-02-03",
-"gemeente": "Breda",
-"plaats": "Breda",
-"provincie": "Noord-Brabant",
-"xy": [
-51.587,
-4.776
-],
-"status": "verleend",
-"gepubliceerd": "2026-02-03",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-47922.html",
 "gezien": [
 2026
 ],
@@ -32858,6 +32154,94 @@
 "status": "verleend",
 "gepubliceerd": "2026-02-02",
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-45121.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "leeuwarden-koningsdag-de-markies-2026-04-27",
+"naam": "Koningsdag De Markies",
+"soort": "Koningsdag",
+"kans": 2,
+"begin": "2026-04-27",
+"eind": "2026-04-27",
+"gemeente": "Leeuwarden",
+"plaats": "Leeuwarden",
+"provincie": "Friesland",
+"xy": [
+53.203,
+5.81
+],
+"status": "verleend",
+"gepubliceerd": "2026-02-03",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-47811.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "rotterdam-openlucht-vlooienmarkt-2026-03-15",
+"naam": "Openlucht Vlooienmarkt",
+"soort": "Markt",
+"kans": 1,
+"begin": "2026-03-13",
+"eind": "2026-03-13",
+"gemeente": "Rotterdam",
+"plaats": "Rotterdam",
+"provincie": "Zuid-Holland",
+"xy": [
+51.922,
+4.479
+],
+"status": "verleend",
+"gepubliceerd": "2026-02-03",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-47522.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "rotterdam-luikse-markt-rommelmarkt-2026-06-21",
+"naam": "Luikse markt / rommelmarkt",
+"soort": "Markt",
+"kans": 1,
+"begin": "2026-06-21",
+"eind": "2026-06-21",
+"gemeente": "Rotterdam",
+"plaats": "Rotterdam",
+"provincie": "Zuid-Holland",
+"xy": [
+51.922,
+4.479
+],
+"status": "aangevraagd",
+"gepubliceerd": "2026-02-03",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-45072.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "breda-carnavalsactiviteiten-2026-02-02",
+"naam": "Carnavalsactiviteiten",
+"soort": "Carnaval",
+"kans": 1,
+"begin": "2026-02-03",
+"eind": "2026-02-03",
+"gemeente": "Breda",
+"plaats": "Breda",
+"provincie": "Noord-Brabant",
+"xy": [
+51.587,
+4.776
+],
+"status": "verleend",
+"gepubliceerd": "2026-02-03",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-47922.html",
 "gezien": [
 2026
 ],
@@ -33480,28 +32864,6 @@
 "tot": 0
 },
 {
-"id": "breda-carnavalsactiviteiten-2026-02-13",
-"naam": "Carnavalsactiviteiten",
-"soort": "Carnaval",
-"kans": 1,
-"begin": "2026-02-13",
-"eind": "2026-02-16",
-"gemeente": "Breda",
-"plaats": "Breda",
-"provincie": "Noord-Brabant",
-"xy": [
-51.587,
-4.776
-],
-"status": "verleend",
-"gepubliceerd": "2026-02-10",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-60089.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
 "id": "coevorden-braderie-met-vlomarkt-in-schoonoord-2026-02-03",
 "naam": "Braderie met vlomarkt in Schoonoord",
 "soort": "Markt",
@@ -33650,28 +33012,6 @@
 "status": "verleend",
 "gepubliceerd": "2026-02-03",
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-46426.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
-"id": "hengelo-genaamd-event-complete-cooking-eating-2026-02-03",
-"naam": "Genaamd: Event Complete Cooking & Eating",
-"soort": "Feest",
-"kans": 1,
-"begin": "2026-02-05",
-"eind": "2026-02-05",
-"gemeente": "Hengelo",
-"plaats": "Hengelo",
-"provincie": "Overijssel",
-"xy": [
-52.266,
-6.793
-],
-"status": "aangevraagd",
-"gepubliceerd": "2026-02-05",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-53102.html",
 "gezien": [
 2026
 ],
@@ -34074,28 +33414,6 @@
 "tot": 0
 },
 {
-"id": "schagen-koningsdag-petten-2026-04-27",
-"naam": "Koningsdag Petten",
-"soort": "Koningsdag",
-"kans": 2,
-"begin": "2026-04-27",
-"eind": "2026-04-27",
-"gemeente": "Schagen",
-"plaats": "Petten",
-"provincie": "Noord-Holland",
-"xy": [
-52.767,
-4.661
-],
-"status": "verleend",
-"gepubliceerd": "2026-02-17",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-72364.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
 "id": "gorinchem-hoppaaa-foodtruckfestival-2026-02-03",
 "naam": "HOPPAAA!! Foodtruckfestival",
 "soort": "Foodfestival",
@@ -34160,6 +33478,50 @@
 2026
 ],
 "tot": 2026
+},
+{
+"id": "hardenberg-boekenmarkt-2026-07-11",
+"naam": "Boekenmarkt",
+"soort": "Markt",
+"kans": 1,
+"begin": "2026-07-11",
+"eind": "2026-07-11",
+"gemeente": "Hardenberg",
+"plaats": "Hardenberg",
+"provincie": "Overijssel",
+"xy": [
+52.576,
+6.619
+],
+"status": "verleend",
+"gepubliceerd": "2026-02-04",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-42534.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "hardenberg-speciaalbierfestival-hardenberg-2026-06-13",
+"naam": "Speciaalbierfestival Hardenberg",
+"soort": "Foodfestival",
+"kans": 3,
+"begin": "2026-06-13",
+"eind": "2026-06-13",
+"gemeente": "Hardenberg",
+"plaats": "Hardenberg",
+"provincie": "Overijssel",
+"xy": [
+52.576,
+6.619
+],
+"status": "verleend",
+"gepubliceerd": "2026-02-04",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-42562.html",
+"gezien": [
+2026
+],
+"tot": 0
 },
 {
 "id": "hoogeveen-binnengekomen-voor-het-12-5-jarig-jubileum-albert-heijn-offerein-2026-05-16",
@@ -34954,28 +34316,6 @@
 "tot": 0
 },
 {
-"id": "dantumadiel-oldtimerfestival-rinsumageast-2026-06-06",
-"naam": "Oldtimerfestival Rinsumageast",
-"soort": "Festival",
-"kans": 2,
-"begin": "2026-06-06",
-"eind": "2026-06-06",
-"gemeente": "Dantumadiel",
-"plaats": "Damwâld",
-"provincie": "Friesland",
-"xy": [
-53.29,
-5.998
-],
-"status": "verleend",
-"gepubliceerd": "2026-06-03",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-253632.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
 "id": "brunssum-vlooienmarkt-te-houden-2026-02-04",
 "naam": "Vlooienmarkt, te houden",
 "soort": "Markt",
@@ -35630,28 +34970,6 @@
 "status": "aangevraagd",
 "gepubliceerd": "2026-02-04",
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-49618.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
-"id": "zaltbommel-brakelse-lenteloop-2026-03-28",
-"naam": "Brakelse Lenteloop",
-"soort": "Sport",
-"kans": 1,
-"begin": "2026-03-28",
-"eind": "2026-03-28",
-"gemeente": "Zaltbommel",
-"plaats": "Zaltbommel",
-"provincie": "Gelderland",
-"xy": [
-51.81,
-5.244
-],
-"status": "verleend",
-"gepubliceerd": "2026-02-20",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-78655.html",
 "gezien": [
 2026
 ],
@@ -36313,22 +35631,66 @@
 "tot": 0
 },
 {
-"id": "brunssum-vlooienmarkt-te-houden-2026-04-19",
-"naam": "Vlooienmarkt, te houden",
-"soort": "Markt",
-"kans": 1,
-"begin": "2026-04-19",
-"eind": "2026-04-19",
-"gemeente": "Brunssum",
-"plaats": "Brunssum",
-"provincie": "Limburg",
+"id": "hengelo-koningsdag-bij-stravinsky-2026-04-27",
+"naam": "Koningsdag bij Stravinsky",
+"soort": "Koningsdag",
+"kans": 2,
+"begin": "2026-04-27",
+"eind": "2026-04-27",
+"gemeente": "Hengelo",
+"plaats": "Hengelo",
+"provincie": "Overijssel",
 "xy": [
-50.947,
-5.971
+52.266,
+6.793
 ],
-"status": "vervallen",
-"gepubliceerd": "2026-02-11",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-56252.html",
+"status": "aangevraagd",
+"gepubliceerd": "2026-02-05",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-53115.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "wijk-bij-duurstede-zomeravond-buitenconcert-2026-07-14",
+"naam": "Zomeravond buitenconcert",
+"soort": "Festival",
+"kans": 1,
+"begin": "2026-07-14",
+"eind": "2026-07-14",
+"gemeente": "Wijk bij Duurstede",
+"plaats": "Wijk bij Duurstede",
+"provincie": "Utrecht",
+"xy": [
+51.974,
+5.342
+],
+"status": "aangevraagd",
+"gepubliceerd": "2026-02-05",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-51954.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "hengelo-genaamd-event-complete-cooking-eating-2026-02-03",
+"naam": "Genaamd: Event Complete Cooking & Eating",
+"soort": "Feest",
+"kans": 1,
+"begin": "2026-02-05",
+"eind": "2026-02-05",
+"gemeente": "Hengelo",
+"plaats": "Hengelo",
+"provincie": "Overijssel",
+"xy": [
+52.266,
+6.793
+],
+"status": "aangevraagd",
+"gepubliceerd": "2026-02-05",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-53102.html",
 "gezien": [
 2026
 ],
@@ -37875,138 +37237,6 @@
 "tot": 0
 },
 {
-"id": "breda-bwf-wielerwedstrijden-breda-moleneind-2026-03-08",
-"naam": "BWF wielerwedstrijden Breda-Moleneind",
-"soort": "Sport",
-"kans": 1,
-"begin": "2026-03-08",
-"eind": "2026-03-08",
-"gemeente": "Breda",
-"plaats": "Breda",
-"provincie": "Noord-Brabant",
-"xy": [
-51.587,
-4.776
-],
-"status": "verleend",
-"gepubliceerd": "2026-02-27",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-92073.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
-"id": "breda-bwf-wielerwedstrijden-breda-moleneind-2026-03-15",
-"naam": "BWF wielerwedstrijden Breda-Moleneind",
-"soort": "Sport",
-"kans": 1,
-"begin": "2026-03-15",
-"eind": "2026-03-15",
-"gemeente": "Breda",
-"plaats": "Breda",
-"provincie": "Noord-Brabant",
-"xy": [
-51.587,
-4.776
-],
-"status": "verleend",
-"gepubliceerd": "2026-02-27",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-92073.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
-"id": "breda-bwf-wielerwedstrijden-breda-moleneind-2026-03-22",
-"naam": "BWF wielerwedstrijden Breda-Moleneind",
-"soort": "Sport",
-"kans": 1,
-"begin": "2026-03-22",
-"eind": "2026-03-22",
-"gemeente": "Breda",
-"plaats": "Breda",
-"provincie": "Noord-Brabant",
-"xy": [
-51.587,
-4.776
-],
-"status": "verleend",
-"gepubliceerd": "2026-02-27",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-92073.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
-"id": "breda-bwf-wielerwedstrijden-breda-moleneind-2026-03-29",
-"naam": "BWF wielerwedstrijden Breda-Moleneind",
-"soort": "Sport",
-"kans": 1,
-"begin": "2026-03-29",
-"eind": "2026-03-29",
-"gemeente": "Breda",
-"plaats": "Breda",
-"provincie": "Noord-Brabant",
-"xy": [
-51.587,
-4.776
-],
-"status": "verleend",
-"gepubliceerd": "2026-02-27",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-92073.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
-"id": "breda-bwf-wielerwedstrijden-breda-moleneind-2026-07-06",
-"naam": "BWF wielerwedstrijden Breda-Moleneind",
-"soort": "Sport",
-"kans": 1,
-"begin": "2026-07-06",
-"eind": "2026-07-06",
-"gemeente": "Breda",
-"plaats": "Breda",
-"provincie": "Noord-Brabant",
-"xy": [
-51.587,
-4.776
-],
-"status": "verleend",
-"gepubliceerd": "2026-02-27",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-92073.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
-"id": "breda-bwf-wielerwedstrijden-breda-moleneind-2026-07-19",
-"naam": "BWF wielerwedstrijden Breda-Moleneind",
-"soort": "Sport",
-"kans": 1,
-"begin": "2026-07-19",
-"eind": "2026-07-19",
-"gemeente": "Breda",
-"plaats": "Breda",
-"provincie": "Noord-Brabant",
-"xy": [
-51.587,
-4.776
-],
-"status": "verleend",
-"gepubliceerd": "2026-02-27",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-92073.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
 "id": "tilburg-koningsdag-korvel-2026-02-05",
 "naam": "Koningsdag Korvel",
 "soort": "Koningsdag",
@@ -38353,6 +37583,94 @@
 "status": "aangevraagd",
 "gepubliceerd": "2026-02-05",
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-51954.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "zaltbommel-two-rivers-marathon-2026-03-15",
+"naam": "Two Rivers Marathon",
+"soort": "Sport",
+"kans": 1,
+"begin": "2026-03-15",
+"eind": "2026-03-15",
+"gemeente": "Zaltbommel",
+"plaats": "Zaltbommel",
+"provincie": "Gelderland",
+"xy": [
+51.81,
+5.244
+],
+"status": "verleend",
+"gepubliceerd": "2026-02-06",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-53608.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "s-hertogenbosch-activiteiten-koningsdag-2026-04-27",
+"naam": "Activiteiten Koningsdag",
+"soort": "Koningsdag",
+"kans": 2,
+"begin": "2026-04-27",
+"eind": "2026-04-27",
+"gemeente": "'s-Hertogenbosch",
+"plaats": "'s-Hertogenbosch",
+"provincie": "Noord-Brabant",
+"xy": [
+51.699,
+5.304
+],
+"status": "aangevraagd",
+"gepubliceerd": "2026-02-06",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-50912.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "gilze-en-rijen-carnaval-dringersgat-2026-02-14",
+"naam": "Carnaval Dringersgat",
+"soort": "Carnaval",
+"kans": 1,
+"begin": "2026-02-17",
+"eind": "2026-02-17",
+"gemeente": "Gilze en Rijen",
+"plaats": "Gilze",
+"provincie": "Noord-Brabant",
+"xy": [
+51.544,
+4.94
+],
+"status": "verleend",
+"gepubliceerd": "2026-02-06",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-54775.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "rotterdam-kids-kermis-keizerswaard-2026-02-20",
+"naam": "Kids Kermis Keizerswaard",
+"soort": "Kermis",
+"kans": 2,
+"begin": "2026-02-27",
+"eind": "2026-02-27",
+"gemeente": "Rotterdam",
+"plaats": "Rotterdam",
+"provincie": "Zuid-Holland",
+"xy": [
+51.922,
+4.479
+],
+"status": "verleend",
+"gepubliceerd": "2026-02-06",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-55196.html",
 "gezien": [
 2026
 ],
@@ -40603,6 +39921,50 @@
 "tot": 0
 },
 {
+"id": "woudenberg-triumph-connect-tour-deels-door-woudenberg-2026-06-13",
+"naam": "Triumph Connect Tour deels door Woudenberg",
+"soort": "Feest",
+"kans": 1,
+"begin": "2026-06-13",
+"eind": "2026-06-13",
+"gemeente": "Woudenberg",
+"plaats": "Woudenberg",
+"provincie": "Utrecht",
+"xy": [
+52.081,
+5.417
+],
+"status": "aangevraagd",
+"gepubliceerd": "2026-02-10",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-60022.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "breda-carnavalsactiviteiten-2026-02-13",
+"naam": "Carnavalsactiviteiten",
+"soort": "Carnaval",
+"kans": 1,
+"begin": "2026-02-13",
+"eind": "2026-02-16",
+"gemeente": "Breda",
+"plaats": "Breda",
+"provincie": "Noord-Brabant",
+"xy": [
+51.587,
+4.776
+],
+"status": "verleend",
+"gepubliceerd": "2026-02-10",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-60089.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
 "id": "groningen-gyas-hunze-race-feest-2026-02-21",
 "naam": "Gyas-Hunze race + feest",
 "soort": "Sport",
@@ -41197,28 +40559,6 @@
 "tot": 0
 },
 {
-"id": "woudenberg-wielerronde-woudenberg-2026-08-29",
-"naam": "Wielerronde Woudenberg",
-"soort": "Sport",
-"kans": 1,
-"begin": "2026-08-29",
-"eind": "2026-08-29",
-"gemeente": "Woudenberg",
-"plaats": "Woudenberg",
-"provincie": "Utrecht",
-"xy": [
-52.081,
-5.417
-],
-"status": "aangevraagd",
-"gepubliceerd": "2026-07-28",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-359631.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
 "id": "rheden-carnaval-sponsorochtend-en-middag-met-livemuziek-2026-02-10",
 "naam": "Carnaval sponsorochtend en middag met livemuziek",
 "soort": "Carnaval",
@@ -41323,28 +40663,6 @@
 "status": "aangevraagd",
 "gepubliceerd": "2026-02-10",
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-59573.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
-"id": "tytsjerksteradiel-avondvierdaagse-2026-05-18",
-"naam": "Avondvierdaagse",
-"soort": "Sport",
-"kans": 1,
-"begin": "2026-05-18",
-"eind": "2026-05-19",
-"gemeente": "Tytsjerksteradiel",
-"plaats": "Eastermar",
-"provincie": "Friesland",
-"xy": [
-53.175,
-6.06
-],
-"status": "aangevraagd",
-"gepubliceerd": "2026-03-26",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-142926.html",
 "gezien": [
 2026
 ],
@@ -41499,6 +40817,50 @@
 "status": "aangevraagd",
 "gepubliceerd": "2026-02-10",
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-59475.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "hilversum-koningsdag-cafe-bravour-s-2026-04-27",
+"naam": "Koningsdag Café Bravour's",
+"soort": "Koningsdag",
+"kans": 2,
+"begin": "2026-04-27",
+"eind": "2026-04-27",
+"gemeente": "Hilversum",
+"plaats": "Hilversum",
+"provincie": "Noord-Holland",
+"xy": [
+52.223,
+5.176
+],
+"status": "aangevraagd",
+"gepubliceerd": "2026-02-11",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-62332.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "brunssum-vlooienmarkt-te-houden-2026-04-19",
+"naam": "Vlooienmarkt, te houden",
+"soort": "Markt",
+"kans": 1,
+"begin": "2026-04-19",
+"eind": "2026-04-19",
+"gemeente": "Brunssum",
+"plaats": "Brunssum",
+"provincie": "Limburg",
+"xy": [
+50.947,
+5.971
+],
+"status": "vervallen",
+"gepubliceerd": "2026-02-11",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-56252.html",
 "gezien": [
 2026
 ],
@@ -42760,7 +42122,7 @@
 },
 {
 "id": "rijssen-holten-koningsdagen-in-2026-02-11",
-"naam": "Koningsdagen in",
+"naam": "Koningsdagen",
 "soort": "Koningsdag",
 "kans": 2,
 "begin": "2026-02-11",
@@ -42995,6 +42357,50 @@
 "status": "aangevraagd",
 "gepubliceerd": "2026-02-11",
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-61074.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "wijk-bij-duurstede-carnavals-weekend-cv-de-briekneuters-2026-02-13",
+"naam": "Carnavals weekend CV de Briekneuters",
+"soort": "Carnaval",
+"kans": 1,
+"begin": "2026-02-15",
+"eind": "2026-02-15",
+"gemeente": "Wijk bij Duurstede",
+"plaats": "Cothen",
+"provincie": "Utrecht",
+"xy": [
+51.997,
+5.308
+],
+"status": "vervallen",
+"gepubliceerd": "2026-02-12",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-63431.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "delft-blues-festival-2026-03-01",
+"naam": "Blues Festival",
+"soort": "Festival",
+"kans": 2,
+"begin": "2026-02-27",
+"eind": "2026-03-01",
+"gemeente": "Delft",
+"plaats": "Delft",
+"provincie": "Zuid-Holland",
+"xy": [
+52.007,
+4.356
+],
+"status": "verleend",
+"gepubliceerd": "2026-02-12",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-61126.html",
 "gezien": [
 2026
 ],
@@ -43947,28 +43353,6 @@
 "tot": 0
 },
 {
-"id": "dronten-leger-des-heils-festival-2026-05-30",
-"naam": "Leger des Heils Festival",
-"soort": "Festival",
-"kans": 2,
-"begin": "2026-05-30",
-"eind": "2026-05-30",
-"gemeente": "Dronten",
-"plaats": "Biddinghuizen",
-"provincie": "Flevoland",
-"xy": [
-52.455,
-5.693
-],
-"status": "verleend",
-"gepubliceerd": "2026-04-20",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-187698.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
 "id": "dronten-opdreef-feestweek-op-evenemententerrein-het-maaiveld-2026-02-12",
 "naam": "Opdreef feestweek op evenemententerrein Het Maaiveld",
 "soort": "Feest",
@@ -44473,6 +43857,94 @@
 2026
 ],
 "tot": 2026
+},
+{
+"id": "rotterdam-openlucht-vlooienmarkt-2026-02-27",
+"naam": "Openlucht Vlooienmarkt",
+"soort": "Markt",
+"kans": 1,
+"begin": "2026-03-01",
+"eind": "2026-03-01",
+"gemeente": "Rotterdam",
+"plaats": "Rotterdam",
+"provincie": "Zuid-Holland",
+"xy": [
+51.922,
+4.479
+],
+"status": "verleend",
+"gepubliceerd": "2026-02-13",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-67990.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "breda-avondvierdaagse-teteringen-2026-06-02",
+"naam": "Avondvierdaagse Teteringen",
+"soort": "Sport",
+"kans": 1,
+"begin": "2026-06-02",
+"eind": "2026-06-05",
+"gemeente": "Breda",
+"plaats": "Teteringen",
+"provincie": "Noord-Brabant",
+"xy": [
+51.609,
+4.821
+],
+"status": "aangevraagd",
+"gepubliceerd": "2026-02-13",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-68204.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "breda-538-koningsnacht-en-koningsdag-2026-04-26",
+"naam": "538 Koningsnacht en Koningsdag",
+"soort": "Koningsdag",
+"kans": 2,
+"begin": "2026-04-27",
+"eind": "2026-04-27",
+"gemeente": "Breda",
+"plaats": "Breda",
+"provincie": "Noord-Brabant",
+"xy": [
+51.587,
+4.776
+],
+"status": "aangevraagd",
+"gepubliceerd": "2026-02-13",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-67067.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "krimpenerwaard-stolwijk-2026-06-20",
+"naam": "Stolwijk",
+"soort": "Feest",
+"kans": 1,
+"begin": "2026-06-20",
+"eind": "2026-06-20",
+"gemeente": "Krimpenerwaard",
+"plaats": "Stolwijk",
+"provincie": "Zuid-Holland",
+"xy": [
+51.972,
+4.774
+],
+"status": "aangevraagd",
+"gepubliceerd": "2026-02-13",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-67198.html",
+"gezien": [
+2026
+],
+"tot": 0
 },
 {
 "id": "overbetuwe-omloop-van-schoonderlogt-d-d-2026-03-29",
@@ -45289,6 +44761,28 @@
 "tot": 0
 },
 {
+"id": "maasdriel-kermis-kerkdriel-2026-07-11",
+"naam": "Kermis Kerkdriel",
+"soort": "Kermis",
+"kans": 2,
+"begin": "2026-07-11",
+"eind": "2026-07-14",
+"gemeente": "Maasdriel",
+"plaats": "Kerkdriel",
+"provincie": "Gelderland",
+"xy": [
+51.772,
+5.335
+],
+"status": "aangevraagd",
+"gepubliceerd": "2026-02-16",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-69088.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
 "id": "het-hogeland-carnaval-2026-02-13",
 "naam": "Carnaval",
 "soort": "Carnaval",
@@ -46081,28 +45575,6 @@
 "tot": 0
 },
 {
-"id": "apeldoorn-oranjefeest-wenum-wiesel-2026-09-04",
-"naam": "Oranjefeest Wenum Wiesel",
-"soort": "Koningsdag",
-"kans": 2,
-"begin": "2026-09-04",
-"eind": "2026-09-06",
-"gemeente": "Apeldoorn",
-"plaats": "Apeldoorn",
-"provincie": "Gelderland",
-"xy": [
-52.21,
-5.969
-],
-"status": "aangevraagd",
-"gepubliceerd": "2026-03-18",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-124950.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
 "id": "veldhoven-carnaval-2026-02-16",
 "naam": "Carnaval",
 "soort": "Carnaval",
@@ -46119,6 +45591,28 @@
 "status": "aangevraagd",
 "gepubliceerd": "2026-02-16",
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-70950.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "schagen-koningsdag-petten-2026-04-27",
+"naam": "Koningsdag Petten",
+"soort": "Koningsdag",
+"kans": 2,
+"begin": "2026-04-27",
+"eind": "2026-04-27",
+"gemeente": "Schagen",
+"plaats": "Petten",
+"provincie": "Noord-Holland",
+"xy": [
+52.767,
+4.661
+],
+"status": "verleend",
+"gepubliceerd": "2026-02-17",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-72364.html",
 "gezien": [
 2026
 ],
@@ -46581,6 +46075,28 @@
 "status": "verleend",
 "gepubliceerd": "2026-02-17",
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-72364.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "houten-koningsdag-2026-04-27",
+"naam": "Koningsdag",
+"soort": "Koningsdag",
+"kans": 2,
+"begin": "2026-04-27",
+"eind": "2026-04-27",
+"gemeente": "Houten",
+"plaats": "Houten",
+"provincie": "Utrecht",
+"xy": [
+52.028,
+5.168
+],
+"status": "aangevraagd",
+"gepubliceerd": "2026-02-18",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-74043.html",
 "gezien": [
 2026
 ],
@@ -47797,6 +47313,28 @@
 "tot": 0
 },
 {
+"id": "zaltbommel-brakelse-lenteloop-2026-03-28",
+"naam": "Brakelse Lenteloop",
+"soort": "Sport",
+"kans": 1,
+"begin": "2026-03-28",
+"eind": "2026-03-28",
+"gemeente": "Zaltbommel",
+"plaats": "Zaltbommel",
+"provincie": "Gelderland",
+"xy": [
+51.81,
+5.244
+],
+"status": "verleend",
+"gepubliceerd": "2026-02-20",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-78655.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
 "id": "het-hogeland-kermis-warffum-2026-08-19",
 "naam": "Kermis Warffum",
 "soort": "Kermis",
@@ -48187,28 +47725,6 @@
 "status": "aangevraagd",
 "gepubliceerd": "2026-02-20",
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-79541.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
-"id": "haarlem-kidsraces-schalkwijk-2026-05-17",
-"naam": "Kidsraces Schalkwijk",
-"soort": "Feest",
-"kans": 1,
-"begin": "2026-05-17",
-"eind": "2026-05-17",
-"gemeente": "Haarlem",
-"plaats": "Haarlem",
-"provincie": "Noord-Holland",
-"xy": [
-52.381,
-4.637
-],
-"status": "verleend",
-"gepubliceerd": "2026-04-03",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-158119.html",
 "gezien": [
 2026
 ],
@@ -50679,6 +50195,138 @@
 "tot": 0
 },
 {
+"id": "breda-bwf-wielerwedstrijden-breda-moleneind-2026-03-08",
+"naam": "BWF wielerwedstrijden Breda-Moleneind",
+"soort": "Sport",
+"kans": 1,
+"begin": "2026-03-08",
+"eind": "2026-03-08",
+"gemeente": "Breda",
+"plaats": "Breda",
+"provincie": "Noord-Brabant",
+"xy": [
+51.587,
+4.776
+],
+"status": "verleend",
+"gepubliceerd": "2026-02-27",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-92073.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "breda-bwf-wielerwedstrijden-breda-moleneind-2026-03-15",
+"naam": "BWF wielerwedstrijden Breda-Moleneind",
+"soort": "Sport",
+"kans": 1,
+"begin": "2026-03-15",
+"eind": "2026-03-15",
+"gemeente": "Breda",
+"plaats": "Breda",
+"provincie": "Noord-Brabant",
+"xy": [
+51.587,
+4.776
+],
+"status": "verleend",
+"gepubliceerd": "2026-02-27",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-92073.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "breda-bwf-wielerwedstrijden-breda-moleneind-2026-03-22",
+"naam": "BWF wielerwedstrijden Breda-Moleneind",
+"soort": "Sport",
+"kans": 1,
+"begin": "2026-03-22",
+"eind": "2026-03-22",
+"gemeente": "Breda",
+"plaats": "Breda",
+"provincie": "Noord-Brabant",
+"xy": [
+51.587,
+4.776
+],
+"status": "verleend",
+"gepubliceerd": "2026-02-27",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-92073.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "breda-bwf-wielerwedstrijden-breda-moleneind-2026-03-29",
+"naam": "BWF wielerwedstrijden Breda-Moleneind",
+"soort": "Sport",
+"kans": 1,
+"begin": "2026-03-29",
+"eind": "2026-03-29",
+"gemeente": "Breda",
+"plaats": "Breda",
+"provincie": "Noord-Brabant",
+"xy": [
+51.587,
+4.776
+],
+"status": "verleend",
+"gepubliceerd": "2026-02-27",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-92073.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "breda-bwf-wielerwedstrijden-breda-moleneind-2026-07-06",
+"naam": "BWF wielerwedstrijden Breda-Moleneind",
+"soort": "Sport",
+"kans": 1,
+"begin": "2026-07-06",
+"eind": "2026-07-06",
+"gemeente": "Breda",
+"plaats": "Breda",
+"provincie": "Noord-Brabant",
+"xy": [
+51.587,
+4.776
+],
+"status": "verleend",
+"gepubliceerd": "2026-02-27",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-92073.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "breda-bwf-wielerwedstrijden-breda-moleneind-2026-07-19",
+"naam": "BWF wielerwedstrijden Breda-Moleneind",
+"soort": "Sport",
+"kans": 1,
+"begin": "2026-07-19",
+"eind": "2026-07-19",
+"gemeente": "Breda",
+"plaats": "Breda",
+"provincie": "Noord-Brabant",
+"xy": [
+51.587,
+4.776
+],
+"status": "verleend",
+"gepubliceerd": "2026-02-27",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-92073.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
 "id": "westerkwartier-feestweek-2026-05-13",
 "naam": "Feestweek",
 "soort": "Feest",
@@ -51144,7 +50792,7 @@
 "id": "s-hertogenbosch-activiteiten-tapt-festival-den-bosch-2026-02-27",
 "naam": "Activiteiten TAPT Festival Den Bosch",
 "soort": "Festival",
-"kans": 3,
+"kans": 2,
 "begin": "2026-02-27",
 "eind": "2026-02-27",
 "gemeente": "'s-Hertogenbosch",
@@ -51166,7 +50814,7 @@
 "id": "s-hertogenbosch-activiteiten-tapt-festival-den-bosch-2026-06-18",
 "naam": "Activiteiten TAPT Festival Den Bosch",
 "soort": "Festival",
-"kans": 3,
+"kans": 2,
 "begin": "2026-06-18",
 "eind": "2026-06-20",
 "gemeente": "'s-Hertogenbosch",
@@ -51188,7 +50836,7 @@
 "id": "s-hertogenbosch-activiteiten-encore-classics-2026-02-27",
 "naam": "Activiteiten Encore Classics",
 "soort": "Sport",
-"kans": 3,
+"kans": 1,
 "begin": "2026-02-27",
 "eind": "2026-02-27",
 "gemeente": "'s-Hertogenbosch",
@@ -51210,7 +50858,7 @@
 "id": "s-hertogenbosch-activiteiten-encore-classics-2026-05-16",
 "naam": "Activiteiten Encore Classics",
 "soort": "Sport",
-"kans": 3,
+"kans": 1,
 "begin": "2026-05-16",
 "eind": "2026-05-16",
 "gemeente": "'s-Hertogenbosch",
@@ -54523,28 +54171,6 @@
 "status": "aangevraagd",
 "gepubliceerd": "2026-03-09",
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-106472.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
-"id": "zandvoort-spartan-race-zandvoort-2026-05-23",
-"naam": "SPARTAN RACE ZANDVOORT",
-"soort": "Sport",
-"kans": 1,
-"begin": "2026-05-24",
-"eind": "2026-05-24",
-"gemeente": "Zandvoort",
-"plaats": "Zandvoort",
-"provincie": "Noord-Holland",
-"xy": [
-52.371,
-4.533
-],
-"status": "verleend",
-"gepubliceerd": "2026-05-18",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-232801.html",
 "gezien": [
 2026
 ],
@@ -58357,6 +57983,28 @@
 "tot": 0
 },
 {
+"id": "apeldoorn-oranjefeest-wenum-wiesel-2026-09-04",
+"naam": "Oranjefeest Wenum Wiesel",
+"soort": "Koningsdag",
+"kans": 2,
+"begin": "2026-09-04",
+"eind": "2026-09-06",
+"gemeente": "Apeldoorn",
+"plaats": "Apeldoorn",
+"provincie": "Gelderland",
+"xy": [
+52.21,
+5.969
+],
+"status": "aangevraagd",
+"gepubliceerd": "2026-03-18",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-124950.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
 "id": "de-wolden-binnengekomen-voor-koningsdag-2026-04-27",
 "naam": "Koningsdag",
 "soort": "Koningsdag",
@@ -58835,6 +58483,28 @@
 "status": "verleend",
 "gepubliceerd": "2026-03-18",
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-121332.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "steenbergen-steenbergen-live-hashtag-festival-2026-05-22",
+"naam": "Steenbergen Live & Hashtag Festival",
+"soort": "Festival",
+"kans": 2,
+"begin": "2026-05-22",
+"eind": "2026-05-22",
+"gemeente": "Steenbergen",
+"plaats": "Steenbergen",
+"provincie": "Noord-Brabant",
+"xy": [
+51.584,
+4.319
+],
+"status": "verleend",
+"gepubliceerd": "2026-03-19",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-128630.html",
 "gezien": [
 2026
 ],
@@ -61283,6 +60953,28 @@
 "tot": 0
 },
 {
+"id": "dantumadiel-kermis-2026-05-06",
+"naam": "Kermis",
+"soort": "Kermis",
+"kans": 2,
+"begin": "2026-05-06",
+"eind": "2026-05-10",
+"gemeente": "Dantumadiel",
+"plaats": "Dantumadiel",
+"provincie": "Friesland",
+"xy": [
+53.29,
+5.998
+],
+"status": "aangevraagd",
+"gepubliceerd": "2026-03-25",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-129441.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
 "id": "achtkarspelen-kruidhof-voorjaarsmarkt-in-buitenpost-2026-05-02",
 "naam": "Kruidhof Voorjaarsmarkt in Buitenpost",
 "soort": "Markt",
@@ -62267,6 +61959,28 @@
 "status": "verleend",
 "gepubliceerd": "2026-03-25",
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-138911.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "tytsjerksteradiel-avondvierdaagse-2026-05-18",
+"naam": "Avondvierdaagse",
+"soort": "Sport",
+"kans": 1,
+"begin": "2026-05-18",
+"eind": "2026-05-19",
+"gemeente": "Tytsjerksteradiel",
+"plaats": "Eastermar",
+"provincie": "Friesland",
+"xy": [
+53.175,
+6.06
+],
+"status": "aangevraagd",
+"gepubliceerd": "2026-03-26",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-142926.html",
 "gezien": [
 2026
 ],
@@ -63681,6 +63395,28 @@
 "tot": 0
 },
 {
+"id": "dronten-dance-village-kids-in-winkelcentrum-suydersee-2026-05-16",
+"naam": "Dance Village Kids in Winkelcentrum Suydersee",
+"soort": "Festival",
+"kans": 2,
+"begin": "2026-05-16",
+"eind": "2026-05-16",
+"gemeente": "Dronten",
+"plaats": "Dronten",
+"provincie": "Flevoland",
+"xy": [
+52.525,
+5.718
+],
+"status": "verleend",
+"gepubliceerd": "2026-03-31",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-151109.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
 "id": "het-hogeland-kermis-2026-05-07",
 "naam": "Kermis",
 "soort": "Kermis",
@@ -64401,6 +64137,28 @@
 "status": "aangevraagd",
 "gepubliceerd": "2026-03-31",
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-150060.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "dantumadiel-lente-braderie-en-muziek-avond-2026-04-10",
+"naam": "Lente braderie en muziek avond",
+"soort": "Markt",
+"kans": 2,
+"begin": "2026-04-11",
+"eind": "2026-04-11",
+"gemeente": "Dantumadiel",
+"plaats": "Damwâld",
+"provincie": "Friesland",
+"xy": [
+53.29,
+5.998
+],
+"status": "verleend",
+"gepubliceerd": "2026-04-01",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-140639.html",
 "gezien": [
 2026
 ],
@@ -66535,6 +66293,28 @@
 "status": "aangevraagd",
 "gepubliceerd": "2026-04-02",
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-144809.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "haarlem-kidsraces-schalkwijk-2026-05-17",
+"naam": "Kidsraces Schalkwijk",
+"soort": "Feest",
+"kans": 1,
+"begin": "2026-05-17",
+"eind": "2026-05-17",
+"gemeente": "Haarlem",
+"plaats": "Haarlem",
+"provincie": "Noord-Holland",
+"xy": [
+52.381,
+4.637
+],
+"status": "verleend",
+"gepubliceerd": "2026-04-03",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-158119.html",
 "gezien": [
 2026
 ],
@@ -71249,6 +71029,28 @@
 "tot": 0
 },
 {
+"id": "steenbergen-koningsdag-2026-04-27",
+"naam": "Koningsdag",
+"soort": "Koningsdag",
+"kans": 2,
+"begin": "2026-04-27",
+"eind": "2026-04-27",
+"gemeente": "Steenbergen",
+"plaats": "Nieuw-Vossemeer",
+"provincie": "Noord-Brabant",
+"xy": [
+51.59,
+4.218
+],
+"status": "verleend",
+"gepubliceerd": "2026-04-15",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-174433.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
 "id": "overbetuwe-vlooienmarkt-2026-05-14",
 "naam": "Vlooienmarkt",
 "soort": "Markt",
@@ -73619,6 +73421,28 @@
 "status": "aangevraagd",
 "gepubliceerd": "2026-04-17",
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-182423.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "dronten-leger-des-heils-festival-2026-05-30",
+"naam": "Leger des Heils Festival",
+"soort": "Festival",
+"kans": 2,
+"begin": "2026-05-30",
+"eind": "2026-05-30",
+"gemeente": "Dronten",
+"plaats": "Biddinghuizen",
+"provincie": "Flevoland",
+"xy": [
+52.455,
+5.693
+],
+"status": "verleend",
+"gepubliceerd": "2026-04-20",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-187698.html",
 "gezien": [
 2026
 ],
@@ -83657,28 +83481,6 @@
 "tot": 0
 },
 {
-"id": "winterswijk-hoek-eibergseweg-grevinkweg-te-winterswijk-meddo-2026-06-26",
-"naam": "Hoek Eibergseweg Grevinkweg te Winterswijk Meddo",
-"soort": "Feest",
-"kans": 1,
-"begin": "2026-06-26",
-"eind": "2026-06-28",
-"gemeente": "Winterswijk",
-"plaats": "Winterswijk",
-"provincie": "Gelderland",
-"xy": [
-51.972,
-6.719
-],
-"status": "aangevraagd",
-"gepubliceerd": "2026-05-06",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-212154.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
 "id": "waterland-culturele-activiteiten-zoals-een-braderie-2026-07-03",
 "naam": "Culturele activiteiten zoals een braderie",
 "soort": "Markt",
@@ -87727,6 +87529,28 @@
 "tot": 0
 },
 {
+"id": "zandvoort-spartan-race-zandvoort-2026-05-23",
+"naam": "SPARTAN RACE ZANDVOORT",
+"soort": "Sport",
+"kans": 1,
+"begin": "2026-05-24",
+"eind": "2026-05-24",
+"gemeente": "Zandvoort",
+"plaats": "Zandvoort",
+"provincie": "Noord-Holland",
+"xy": [
+52.371,
+4.533
+],
+"status": "verleend",
+"gepubliceerd": "2026-05-18",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-232801.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
 "id": "leudal-ambras-voetbaltoernooi-met-feestavond-2026-05-22",
 "naam": "Ambras voetbaltoernooi met feestavond",
 "soort": "Sport",
@@ -90345,28 +90169,6 @@
 "tot": 0
 },
 {
-"id": "krimpenerwaard-stolwijk-2026-06-14",
-"naam": "Stolwijk",
-"soort": "Feest",
-"kans": 1,
-"begin": "2026-06-14",
-"eind": "2026-06-14",
-"gemeente": "Krimpenerwaard",
-"plaats": "Stolwijk",
-"provincie": "Zuid-Holland",
-"xy": [
-51.972,
-4.774
-],
-"status": "aangevraagd",
-"gepubliceerd": "2026-05-29",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-253645.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
 "id": "gulpen-wittem-kermis-mechelen-2026-06-21",
 "naam": "Kermis Mechelen",
 "soort": "Kermis",
@@ -92941,6 +92743,28 @@
 "tot": 0
 },
 {
+"id": "krimpenerwaard-stolwijk-2026-06-14",
+"naam": "Stolwijk",
+"soort": "Feest",
+"kans": 1,
+"begin": "2026-06-14",
+"eind": "2026-06-14",
+"gemeente": "Krimpenerwaard",
+"plaats": "Stolwijk",
+"provincie": "Zuid-Holland",
+"xy": [
+51.972,
+4.774
+],
+"status": "aangevraagd",
+"gepubliceerd": "2026-05-29",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-253645.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
 "id": "alkmaar-ruis-festival-2026-08-22",
 "naam": "Ruis Festival",
 "soort": "Festival",
@@ -94805,6 +94629,50 @@
 "status": "aangevraagd",
 "gepubliceerd": "2026-06-02",
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-256106.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "dantumadiel-bouwvak-festival-2026-07-04",
+"naam": "Bouwvak Festival",
+"soort": "Festival",
+"kans": 2,
+"begin": "2026-07-04",
+"eind": "2026-07-04",
+"gemeente": "Dantumadiel",
+"plaats": "Damwâld",
+"provincie": "Friesland",
+"xy": [
+53.29,
+5.998
+],
+"status": "verleend",
+"gepubliceerd": "2026-06-03",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-257511.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "dantumadiel-oldtimerfestival-rinsumageast-2026-06-06",
+"naam": "Oldtimerfestival Rinsumageast",
+"soort": "Festival",
+"kans": 2,
+"begin": "2026-06-06",
+"eind": "2026-06-06",
+"gemeente": "Dantumadiel",
+"plaats": "Damwâld",
+"provincie": "Friesland",
+"xy": [
+53.29,
+5.998
+],
+"status": "verleend",
+"gepubliceerd": "2026-06-03",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-253632.html",
 "gezien": [
 2026
 ],
@@ -111311,28 +111179,6 @@
 "tot": 0
 },
 {
-"id": "haarlem-schalkwijk-2026-09-06",
-"naam": "Schalkwijk",
-"soort": "Feest",
-"kans": 1,
-"begin": "2026-09-06",
-"eind": "2026-09-06",
-"gemeente": "Haarlem",
-"plaats": "Haarlem",
-"provincie": "Noord-Holland",
-"xy": [
-52.381,
-4.637
-],
-"status": "verleend",
-"gepubliceerd": "2026-09-01",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-410371.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
 "id": "gulpen-wittem-schuttersfeest-epen-2026-08-21",
 "naam": "Schuttersfeest Epen",
 "soort": "Feest",
@@ -117339,6 +117185,28 @@
 "tot": 0
 },
 {
+"id": "woudenberg-wielerronde-woudenberg-2026-08-29",
+"naam": "Wielerronde Woudenberg",
+"soort": "Sport",
+"kans": 1,
+"begin": "2026-08-29",
+"eind": "2026-08-29",
+"gemeente": "Woudenberg",
+"plaats": "Woudenberg",
+"provincie": "Utrecht",
+"xy": [
+52.081,
+5.417
+],
+"status": "aangevraagd",
+"gepubliceerd": "2026-07-28",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-359631.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
 "id": "westerkwartier-feestweek-oldehove-2026-09-08",
 "naam": "Feestweek Oldehove",
 "soort": "Feest",
@@ -123103,6 +122971,28 @@
 "tot": 0
 },
 {
+"id": "steenbergen-september-kermis-dinteloord-2026-09-23",
+"naam": "September kermis Dinteloord",
+"soort": "Kermis",
+"kans": 2,
+"begin": "2026-09-25",
+"eind": "2026-09-28",
+"gemeente": "Steenbergen",
+"plaats": "Dinteloord",
+"provincie": "Noord-Brabant",
+"xy": [
+51.635,
+4.369
+],
+"status": "verleend",
+"gepubliceerd": "2026-08-19",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-391929.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
 "id": "losser-evenement-kermis-losser-2026-10-02",
 "naam": "Kermis Losser",
 "soort": "Kermis",
@@ -125061,28 +124951,6 @@
 "tot": 0
 },
 {
-"id": "twenterand-koopzondag-kofferbakverkoop-2026-10-04",
-"naam": "Koopzondag kofferbakverkoop",
-"soort": "Markt",
-"kans": 1,
-"begin": "2026-10-04",
-"eind": "2026-10-04",
-"gemeente": "Twenterand",
-"plaats": "Vroomshoop",
-"provincie": "Overijssel",
-"xy": [
-52.461,
-6.565
-],
-"status": "verleend",
-"gepubliceerd": "2026-09-17",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-436587.html",
-"gezien": [
-2026
-],
-"tot": 0
-},
-{
 "id": "land-van-cuijk-kermis-groeningen-2026-09-04",
 "naam": "Kermis Groeningen",
 "soort": "Kermis",
@@ -125451,6 +125319,28 @@
 "status": "aangevraagd",
 "gepubliceerd": "2026-08-27",
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-403451.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "gouda-singelloop-gouda-2026datum-evenement-2026-09-05",
+"naam": "Singelloop Gouda 2026Datum evenement",
+"soort": "Sport",
+"kans": 1,
+"begin": "2026-09-05",
+"eind": "2026-09-06",
+"gemeente": "Gouda",
+"plaats": "Gouda",
+"provincie": "Zuid-Holland",
+"xy": [
+52.017,
+4.708
+],
+"status": "verleend",
+"gepubliceerd": "2026-08-28",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-405608.html",
 "gezien": [
 2026
 ],
@@ -126001,6 +125891,28 @@
 "status": "verleend",
 "gepubliceerd": "2026-08-31",
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-409210.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "haarlem-schalkwijk-2026-09-06",
+"naam": "Schalkwijk",
+"soort": "Feest",
+"kans": 1,
+"begin": "2026-09-06",
+"eind": "2026-09-06",
+"gemeente": "Haarlem",
+"plaats": "Haarlem",
+"provincie": "Noord-Holland",
+"xy": [
+52.381,
+4.637
+],
+"status": "verleend",
+"gepubliceerd": "2026-09-01",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-410371.html",
 "gezien": [
 2026
 ],
@@ -129879,6 +129791,28 @@
 "tot": 0
 },
 {
+"id": "twenterand-koopzondag-kofferbakverkoop-2026-10-04",
+"naam": "Koopzondag kofferbakverkoop",
+"soort": "Markt",
+"kans": 1,
+"begin": "2026-10-04",
+"eind": "2026-10-04",
+"gemeente": "Twenterand",
+"plaats": "Vroomshoop",
+"provincie": "Overijssel",
+"xy": [
+52.461,
+6.565
+],
+"status": "verleend",
+"gepubliceerd": "2026-09-17",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-436587.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
 "id": "gouda-kermis-gouda-2026-09-22",
 "naam": "Kermis Gouda",
 "soort": "Kermis",
@@ -133500,9 +133434,9 @@
 53.192,
 5.99
 ],
-"status": "aangevraagd",
-"gepubliceerd": "2026-10-07",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-469005.html",
+"status": "verleend",
+"gepubliceerd": "2026-12-24",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-604739.html",
 "gezien": [
 2026
 ],
@@ -133522,9 +133456,9 @@
 53.192,
 5.99
 ],
-"status": "aangevraagd",
-"gepubliceerd": "2026-10-07",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-469005.html",
+"status": "verleend",
+"gepubliceerd": "2026-12-24",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-604739.html",
 "gezien": [
 2027
 ],
@@ -138657,28 +138591,6 @@
 "tot": 0
 },
 {
-"id": "zoetermeer-halve-marathon-zoetermeer-2027-01-24",
-"naam": "Halve Marathon Zoetermeer",
-"soort": "Sport",
-"kans": 1,
-"begin": "2027-01-24",
-"eind": "2027-01-24",
-"gemeente": "Zoetermeer",
-"plaats": "Zoetermeer",
-"provincie": "Zuid-Holland",
-"xy": [
-52.057,
-4.493
-],
-"status": "aangevraagd",
-"gepubliceerd": "2026-12-23",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-599953.html",
-"gezien": [
-2027
-],
-"tot": 0
-},
-{
 "id": "zoetermeer-kiki-s-kerstmarkt-2026-12-19",
 "naam": "Kiki's Kerstmarkt",
 "soort": "Markt",
@@ -138825,8 +138737,8 @@
 4.493
 ],
 "status": "aangevraagd",
-"gepubliceerd": "2026-11-09",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-522368.html",
+"gepubliceerd": "2026-12-24",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-604818.html",
 "gezien": [
 2027
 ],
@@ -141355,8 +141267,8 @@
 6.376
 ],
 "status": "aangevraagd",
-"gepubliceerd": "2026-11-18",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-538816.html",
+"gepubliceerd": "2026-12-24",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-604682.html",
 "gezien": [
 2027
 ],
@@ -144105,8 +144017,8 @@
 6.199
 ],
 "status": "aangevraagd",
-"gepubliceerd": "2026-12-02",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-561836.html",
+"gepubliceerd": "2026-12-24",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-604948.html",
 "gezien": [
 2027
 ],
@@ -144884,8 +144796,8 @@
 "naam": "Pleinfeest carnaval",
 "soort": "Carnaval",
 "kans": 1,
-"begin": "2027-02-06",
-"eind": "2027-02-06",
+"begin": "2027-02-05",
+"eind": "2027-02-09",
 "gemeente": "Land van Cuijk",
 "plaats": "Land van Cuijk",
 "provincie": "Noord-Brabant",
@@ -144894,8 +144806,8 @@
 5.879
 ],
 "status": "verleend",
-"gepubliceerd": "2026-12-07",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-569098.html",
+"gepubliceerd": "2026-12-24",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-602905.html",
 "gezien": [
 2027
 ],
@@ -145338,50 +145250,6 @@
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-571460.html",
 "gezien": [
 2026
-],
-"tot": 0
-},
-{
-"id": "voorne-aan-zee-grote-zomermarkt-2027-08-04",
-"naam": "Grote Zomermarkt",
-"soort": "Markt",
-"kans": 2,
-"begin": "2027-08-04",
-"eind": "2027-08-04",
-"gemeente": "Voorne aan Zee",
-"plaats": "Brielle",
-"provincie": "Zuid-Holland",
-"xy": [
-51.902,
-4.162
-],
-"status": "verleend",
-"gepubliceerd": "2026-12-23",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-598497.html",
-"gezien": [
-2027
-],
-"tot": 0
-},
-{
-"id": "voorne-aan-zee-grote-zomermarkt-2027-08-18",
-"naam": "Grote Zomermarkt",
-"soort": "Markt",
-"kans": 2,
-"begin": "2027-08-18",
-"eind": "2027-08-18",
-"gemeente": "Voorne aan Zee",
-"plaats": "Brielle",
-"provincie": "Zuid-Holland",
-"xy": [
-51.902,
-4.162
-],
-"status": "verleend",
-"gepubliceerd": "2026-12-23",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-598497.html",
-"gezien": [
-2027
 ],
 "tot": 0
 },
@@ -145972,8 +145840,8 @@
 4.493
 ],
 "status": "aangevraagd",
-"gepubliceerd": "2026-12-10",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-574894.html",
+"gepubliceerd": "2026-12-24",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-604945.html",
 "gezien": [
 2027
 ],
@@ -148008,8 +147876,8 @@
 "naam": "Carnaval Restaurant + Bar Nog Eentje",
 "soort": "Carnaval",
 "kans": 1,
-"begin": "2027-02-06",
-"eind": "2027-02-08",
+"begin": "2027-02-05",
+"eind": "2027-02-09",
 "gemeente": "Leusden",
 "plaats": "Leusden",
 "provincie": "Utrecht",
@@ -148018,8 +147886,8 @@
 5.432
 ],
 "status": "verleend",
-"gepubliceerd": "2026-12-17",
-"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-589432.html",
+"gepubliceerd": "2026-12-24",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-602814.html",
 "gezien": [
 2027
 ],
@@ -148884,6 +148752,72 @@
 "tot": 0
 },
 {
+"id": "zoetermeer-halve-marathon-zoetermeer-2027-01-24",
+"naam": "Halve Marathon Zoetermeer",
+"soort": "Sport",
+"kans": 1,
+"begin": "2027-01-24",
+"eind": "2027-01-24",
+"gemeente": "Zoetermeer",
+"plaats": "Zoetermeer",
+"provincie": "Zuid-Holland",
+"xy": [
+52.057,
+4.493
+],
+"status": "aangevraagd",
+"gepubliceerd": "2026-12-23",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-599953.html",
+"gezien": [
+2027
+],
+"tot": 0
+},
+{
+"id": "voorne-aan-zee-grote-zomermarkt-2027-08-04",
+"naam": "Grote Zomermarkt",
+"soort": "Markt",
+"kans": 2,
+"begin": "2027-08-04",
+"eind": "2027-08-04",
+"gemeente": "Voorne aan Zee",
+"plaats": "Brielle",
+"provincie": "Zuid-Holland",
+"xy": [
+51.902,
+4.162
+],
+"status": "verleend",
+"gepubliceerd": "2026-12-23",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-598497.html",
+"gezien": [
+2027
+],
+"tot": 0
+},
+{
+"id": "voorne-aan-zee-grote-zomermarkt-2027-08-18",
+"naam": "Grote Zomermarkt",
+"soort": "Markt",
+"kans": 2,
+"begin": "2027-08-18",
+"eind": "2027-08-18",
+"gemeente": "Voorne aan Zee",
+"plaats": "Brielle",
+"provincie": "Zuid-Holland",
+"xy": [
+51.902,
+4.162
+],
+"status": "verleend",
+"gepubliceerd": "2026-12-23",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-598497.html",
+"gezien": [
+2027
+],
+"tot": 0
+},
+{
 "id": "woerden-culinair-festival-viva-woerden-2027-06-25",
 "naam": "Culinair festival Viva! Woerden",
 "soort": "Foodfestival",
@@ -149384,6 +149318,446 @@
 "status": "aangevraagd",
 "gepubliceerd": "2026-12-23",
 "bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-594716.html",
+"gezien": [
+2027
+],
+"tot": 0
+},
+{
+"id": "midden-delfland-moore-drv-middendelfland-halve-marathon-2027-02-14",
+"naam": "Moore DRV MiddenDelfland Halve Marathon",
+"soort": "Sport",
+"kans": 1,
+"begin": "2027-02-14",
+"eind": "2027-02-14",
+"gemeente": "Midden-Delfland",
+"plaats": "Midden-Delfland",
+"provincie": "Zuid-Holland",
+"xy": [
+51.976,
+4.314
+],
+"status": "verleend",
+"gepubliceerd": "2026-12-24",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-599855.html",
+"gezien": [
+2027
+],
+"tot": 0
+},
+{
+"id": "raalte-feestweekend-geweld-uut-de-bochte-2027-03-18",
+"naam": "Feestweekend Geweld uut de Bochte",
+"soort": "Feest",
+"kans": 2,
+"begin": "2027-03-18",
+"eind": "2027-03-20",
+"gemeente": "Raalte",
+"plaats": "Raalte",
+"provincie": "Overijssel",
+"xy": [
+52.386,
+6.275
+],
+"status": "aangevraagd",
+"gepubliceerd": "2026-12-24",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-604300.html",
+"gezien": [
+2027
+],
+"tot": 0
+},
+{
+"id": "haaksbergen-boerenmarkt-2027-03-21",
+"naam": "Boerenmarkt",
+"soort": "Markt",
+"kans": 2,
+"begin": "2027-03-21",
+"eind": "2027-03-21",
+"gemeente": "Haaksbergen",
+"plaats": "Haaksbergen",
+"provincie": "Overijssel",
+"xy": [
+52.157,
+6.739
+],
+"status": "aangevraagd",
+"gepubliceerd": "2026-12-24",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-603925.html",
+"gezien": [
+2027
+],
+"tot": 0
+},
+{
+"id": "raalte-muziekmarathon-alles-is-liefde-2027-02-13",
+"naam": "Muziekmarathon Alles is liefde",
+"soort": "Sport",
+"kans": 1,
+"begin": "2027-02-13",
+"eind": "2027-02-14",
+"gemeente": "Raalte",
+"plaats": "Heino",
+"provincie": "Overijssel",
+"xy": [
+52.437,
+6.233
+],
+"status": "aangevraagd",
+"gepubliceerd": "2026-12-24",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-604270.html",
+"gezien": [
+2027
+],
+"tot": 0
+},
+{
+"id": "oudewater-manegefeest-2027-03-13",
+"naam": "Manegefeest",
+"soort": "Feest",
+"kans": 1,
+"begin": "2027-03-13",
+"eind": "2027-03-13",
+"gemeente": "Oudewater",
+"plaats": "Oudewater",
+"provincie": "Utrecht",
+"xy": [
+52.025,
+4.868
+],
+"status": "aangevraagd",
+"gepubliceerd": "2026-12-24",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-603038.html",
+"gezien": [
+2027
+],
+"tot": 0
+},
+{
+"id": "borger-odoorn-pinkstermarkt-nieuw-buinen-2027-05-16",
+"naam": "Pinkstermarkt Nieuw-Buinen",
+"soort": "Markt",
+"kans": 2,
+"begin": "2027-05-16",
+"eind": "2027-05-16",
+"gemeente": "Borger-Odoorn",
+"plaats": "Nieuw-Buinen",
+"provincie": "Drenthe",
+"xy": [
+52.962,
+6.95
+],
+"status": "verleend",
+"gepubliceerd": "2026-12-24",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-603856.html",
+"gezien": [
+2027
+],
+"tot": 0
+},
+{
+"id": "drechterland-jubileumavond-carnavalsvereniging-in-dorphuis-de-schalm-2027-01-16",
+"naam": "Jubileumavond carnavalsvereniging in Dorphuis de Schalm",
+"soort": "Carnaval",
+"kans": 1,
+"begin": "2027-01-16",
+"eind": "2027-01-16",
+"gemeente": "Drechterland",
+"plaats": "Drechterland",
+"provincie": "Noord-Holland",
+"xy": [
+52.663,
+5.203
+],
+"status": "verleend",
+"gepubliceerd": "2026-12-24",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-604854.html",
+"gezien": [
+2027
+],
+"tot": 0
+},
+{
+"id": "purmerend-laag-hollandse-makersmarkt-2027-04-17",
+"naam": "Laag Hollandse Makersmarkt",
+"soort": "Markt",
+"kans": 2,
+"begin": "2027-04-17",
+"eind": "2027-04-17",
+"gemeente": "Purmerend",
+"plaats": "Purmerend",
+"provincie": "Noord-Holland",
+"xy": [
+52.505,
+4.96
+],
+"status": "aangevraagd",
+"gepubliceerd": "2026-12-24",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-604849.html",
+"gezien": [
+2027
+],
+"tot": 0
+},
+{
+"id": "purmerend-laag-hollandse-makersmarkt-2027-06-19",
+"naam": "Laag Hollandse Makersmarkt",
+"soort": "Markt",
+"kans": 2,
+"begin": "2027-06-19",
+"eind": "2027-06-19",
+"gemeente": "Purmerend",
+"plaats": "Purmerend",
+"provincie": "Noord-Holland",
+"xy": [
+52.505,
+4.96
+],
+"status": "aangevraagd",
+"gepubliceerd": "2026-12-24",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-604849.html",
+"gezien": [
+2027
+],
+"tot": 0
+},
+{
+"id": "purmerend-laag-hollandse-makersmarkt-2027-09-25",
+"naam": "Laag Hollandse Makersmarkt",
+"soort": "Markt",
+"kans": 2,
+"begin": "2027-09-25",
+"eind": "2027-09-25",
+"gemeente": "Purmerend",
+"plaats": "Purmerend",
+"provincie": "Noord-Holland",
+"xy": [
+52.505,
+4.96
+],
+"status": "aangevraagd",
+"gepubliceerd": "2026-12-24",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-604849.html",
+"gezien": [
+2027
+],
+"tot": 0
+},
+{
+"id": "purmerend-laag-hollandse-makersmarkt-2027-12-11",
+"naam": "Laag Hollandse Makersmarkt",
+"soort": "Markt",
+"kans": 2,
+"begin": "2027-12-11",
+"eind": "2027-12-11",
+"gemeente": "Purmerend",
+"plaats": "Purmerend",
+"provincie": "Noord-Holland",
+"xy": [
+52.505,
+4.96
+],
+"status": "aangevraagd",
+"gepubliceerd": "2026-12-24",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-604849.html",
+"gezien": [
+2027
+],
+"tot": 0
+},
+{
+"id": "zandvoort-omloop-van-zandvoort-2027-03-21",
+"naam": "Omloop van Zandvoort",
+"soort": "Sport",
+"kans": 1,
+"begin": "2027-03-21",
+"eind": "2027-03-21",
+"gemeente": "Zandvoort",
+"plaats": "Zandvoort",
+"provincie": "Noord-Holland",
+"xy": [
+52.371,
+4.533
+],
+"status": "aangevraagd",
+"gepubliceerd": "2026-12-24",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-604697.html",
+"gezien": [
+2027
+],
+"tot": 0
+},
+{
+"id": "son-en-breugel-jeugdcarnaval-2027-02-05",
+"naam": "Jeugdcarnaval",
+"soort": "Carnaval",
+"kans": 1,
+"begin": "2027-02-05",
+"eind": "2027-02-07",
+"gemeente": "Son en Breugel",
+"plaats": "Son en Breugel",
+"provincie": "Noord-Brabant",
+"xy": [
+51.517,
+5.496
+],
+"status": "verleend",
+"gepubliceerd": "2026-12-24",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-600585.html",
+"gezien": [
+2027
+],
+"tot": 0
+},
+{
+"id": "borger-odoorn-jaarmarkt-valthermond-2027-06-05",
+"naam": "Jaarmarkt Valthermond",
+"soort": "Markt",
+"kans": 2,
+"begin": "2027-06-05",
+"eind": "2027-06-05",
+"gemeente": "Borger-Odoorn",
+"plaats": "Valthermond",
+"provincie": "Drenthe",
+"xy": [
+52.882,
+6.963
+],
+"status": "verleend",
+"gepubliceerd": "2026-12-24",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-603998.html",
+"gezien": [
+2027
+],
+"tot": 0
+},
+{
+"id": "westerwolde-rommelmarkt-scouting-ter-apel-2027-06-19",
+"naam": "Rommelmarkt Scouting Ter Apel",
+"soort": "Markt",
+"kans": 1,
+"begin": "2027-06-19",
+"eind": "2027-06-19",
+"gemeente": "Westerwolde",
+"plaats": "Westerwolde",
+"provincie": "Groningen",
+"xy": [
+52.877,
+7.06
+],
+"status": "verleend",
+"gepubliceerd": "2026-12-24",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-604559.html",
+"gezien": [
+2027
+],
+"tot": 0
+},
+{
+"id": "oosterhout-voorjaarsbraderie-zuiderhout-2027-04-17",
+"naam": "Voorjaarsbraderie Zuiderhout",
+"soort": "Markt",
+"kans": 2,
+"begin": "2027-04-17",
+"eind": "2027-04-17",
+"gemeente": "Oosterhout",
+"plaats": "Oosterhout",
+"provincie": "Noord-Brabant",
+"xy": [
+51.645,
+4.86
+],
+"status": "verleend",
+"gepubliceerd": "2026-12-24",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-602348.html",
+"gezien": [
+2027
+],
+"tot": 0
+},
+{
+"id": "sluis-32ste-internationale-zwinstedenloop-2027-03-21",
+"naam": "32ste Internationale Zwinstedenloop",
+"soort": "Sport",
+"kans": 1,
+"begin": "2027-03-21",
+"eind": "2027-03-21",
+"gemeente": "Sluis",
+"plaats": "Sluis",
+"provincie": "Zeeland",
+"xy": [
+51.308,
+3.386
+],
+"status": "aangevraagd",
+"gepubliceerd": "2026-12-24",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-604794.html",
+"gezien": [
+2027
+],
+"tot": 0
+},
+{
+"id": "utrechtse-heuvelrug-koningsdag-maarsbergen-2026-12-22",
+"naam": "Koningsdag Maarsbergen",
+"soort": "Koningsdag",
+"kans": 2,
+"begin": "2026-12-22",
+"eind": "2026-12-22",
+"gemeente": "Utrechtse Heuvelrug",
+"plaats": "Maarsbergen",
+"provincie": "Utrecht",
+"xy": [
+52.058,
+5.406
+],
+"status": "aangevraagd",
+"gepubliceerd": "2026-12-24",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-604997.html",
+"gezien": [
+2026
+],
+"tot": 0
+},
+{
+"id": "utrechtse-heuvelrug-koningsdag-maarsbergen-2027-04-27",
+"naam": "Koningsdag Maarsbergen",
+"soort": "Koningsdag",
+"kans": 2,
+"begin": "2027-04-27",
+"eind": "2027-04-27",
+"gemeente": "Utrechtse Heuvelrug",
+"plaats": "Maarsbergen",
+"provincie": "Utrecht",
+"xy": [
+52.058,
+5.406
+],
+"status": "aangevraagd",
+"gepubliceerd": "2026-12-24",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-604997.html",
+"gezien": [
+2027
+],
+"tot": 0
+},
+{
+"id": "westerkwartier-flinke-pink-festival-2027-05-14",
+"naam": "Flinke Pink Festival",
+"soort": "Festival",
+"kans": 2,
+"begin": "2027-05-14",
+"eind": "2027-05-17",
+"gemeente": "Westerkwartier",
+"plaats": "Leek",
+"provincie": "Groningen",
+"xy": [
+53.163,
+6.376
+],
+"status": "aangevraagd",
+"gepubliceerd": "2026-12-24",
+"bron": "https://zoek.officielebekendmakingen.nl/gmb-2026-605038.html",
 "gezien": [
 2027
 ],
@@ -177662,6 +178036,7 @@
 "gmb-2026-450867",
 "gmb-2026-450915",
 "gmb-2026-450949",
+"gmb-2026-451",
 "gmb-2026-451004",
 "gmb-2026-451012",
 "gmb-2026-45103",
@@ -177703,6 +178078,7 @@
 "gmb-2026-451886",
 "gmb-2026-451890",
 "gmb-2026-451930",
+"gmb-2026-452",
 "gmb-2026-452017",
 "gmb-2026-452020",
 "gmb-2026-45206",
@@ -184530,6 +184906,7 @@
 "gmb-2026-587028",
 "gmb-2026-587067",
 "gmb-2026-58710",
+"gmb-2026-587120",
 "gmb-2026-587122",
 "gmb-2026-587171",
 "gmb-2026-587174",
@@ -184719,6 +185096,7 @@
 "gmb-2026-59113",
 "gmb-2026-591200",
 "gmb-2026-591241",
+"gmb-2026-591357",
 "gmb-2026-59140",
 "gmb-2026-591434",
 "gmb-2026-591468",
@@ -184944,6 +185322,7 @@
 "gmb-2026-597515",
 "gmb-2026-597573",
 "gmb-2026-59761",
+"gmb-2026-597718",
 "gmb-2026-597744",
 "gmb-2026-597751",
 "gmb-2026-597839",
@@ -185015,6 +185394,7 @@
 "gmb-2026-599640",
 "gmb-2026-599726",
 "gmb-2026-599808",
+"gmb-2026-599855",
 "gmb-2026-599876",
 "gmb-2026-599953",
 "gmb-2026-599973",
@@ -185041,13 +185421,20 @@
 "gmb-2026-600460",
 "gmb-2026-60047",
 "gmb-2026-600502",
+"gmb-2026-600511",
 "gmb-2026-600523",
 "gmb-2026-600549",
 "gmb-2026-600562",
+"gmb-2026-600578",
+"gmb-2026-600585",
 "gmb-2026-600593",
 "gmb-2026-600645",
 "gmb-2026-600690",
+"gmb-2026-600720",
+"gmb-2026-600733",
+"gmb-2026-600748",
 "gmb-2026-600751",
+"gmb-2026-600761",
 "gmb-2026-600766",
 "gmb-2026-600777",
 "gmb-2026-600790",
@@ -185057,48 +185444,149 @@
 "gmb-2026-60089",
 "gmb-2026-601010",
 "gmb-2026-60116",
+"gmb-2026-601231",
 "gmb-2026-601236",
 "gmb-2026-601246",
 "gmb-2026-601271",
 "gmb-2026-60134",
 "gmb-2026-601348",
+"gmb-2026-601349",
+"gmb-2026-601380",
 "gmb-2026-601396",
 "gmb-2026-60143",
 "gmb-2026-601443",
 "gmb-2026-601452",
 "gmb-2026-601453",
+"gmb-2026-601461",
 "gmb-2026-601467",
+"gmb-2026-601468",
+"gmb-2026-601477",
 "gmb-2026-601482",
+"gmb-2026-601486",
+"gmb-2026-601491",
+"gmb-2026-601528",
 "gmb-2026-601534",
+"gmb-2026-601543",
 "gmb-2026-601546",
 "gmb-2026-601550",
 "gmb-2026-601569",
 "gmb-2026-601803",
+"gmb-2026-601890",
+"gmb-2026-601895",
+"gmb-2026-601954",
+"gmb-2026-601956",
+"gmb-2026-602029",
+"gmb-2026-602069",
+"gmb-2026-602084",
+"gmb-2026-602131",
+"gmb-2026-602138",
+"gmb-2026-602164",
+"gmb-2026-602173",
+"gmb-2026-602194",
+"gmb-2026-602195",
+"gmb-2026-602204",
+"gmb-2026-602213",
+"gmb-2026-602222",
 "gmb-2026-60226",
+"gmb-2026-602342",
+"gmb-2026-602348",
 "gmb-2026-60246",
 "gmb-2026-60250",
+"gmb-2026-602523",
+"gmb-2026-602545",
+"gmb-2026-602568",
+"gmb-2026-602631",
+"gmb-2026-602636",
+"gmb-2026-602650",
+"gmb-2026-602671",
+"gmb-2026-602681",
+"gmb-2026-602688",
 "gmb-2026-6027",
+"gmb-2026-602814",
+"gmb-2026-602840",
+"gmb-2026-602859",
 "gmb-2026-60288",
+"gmb-2026-602893",
+"gmb-2026-602905",
+"gmb-2026-602925",
 "gmb-2026-602947",
+"gmb-2026-602952",
+"gmb-2026-602973",
+"gmb-2026-602994",
+"gmb-2026-603038",
+"gmb-2026-603106",
 "gmb-2026-60311",
+"gmb-2026-603273",
 "gmb-2026-60329",
+"gmb-2026-603300",
+"gmb-2026-603352",
+"gmb-2026-603421",
 "gmb-2026-60343",
+"gmb-2026-603470",
+"gmb-2026-603487",
+"gmb-2026-603514",
+"gmb-2026-603589",
 "gmb-2026-60360",
+"gmb-2026-603659",
+"gmb-2026-603705",
 "gmb-2026-60374",
 "gmb-2026-60375",
+"gmb-2026-603834",
+"gmb-2026-603856",
+"gmb-2026-603892",
 "gmb-2026-60391",
+"gmb-2026-603925",
+"gmb-2026-603956",
+"gmb-2026-603972",
+"gmb-2026-603977",
+"gmb-2026-603984",
+"gmb-2026-603998",
 "gmb-2026-60405",
 "gmb-2026-60406",
+"gmb-2026-604082",
+"gmb-2026-604173",
+"gmb-2026-604199",
+"gmb-2026-604206",
 "gmb-2026-60422",
+"gmb-2026-604243",
+"gmb-2026-604253",
+"gmb-2026-604270",
+"gmb-2026-604300",
+"gmb-2026-604319",
+"gmb-2026-604325",
 "gmb-2026-60435",
+"gmb-2026-604358",
 "gmb-2026-60443",
 "gmb-2026-60444",
+"gmb-2026-604460",
+"gmb-2026-604510",
+"gmb-2026-604530",
+"gmb-2026-604559",
+"gmb-2026-604607",
 "gmb-2026-60461",
+"gmb-2026-604655",
+"gmb-2026-604659",
 "gmb-2026-60467",
+"gmb-2026-604682",
+"gmb-2026-604697",
 "gmb-2026-60470",
+"gmb-2026-604715",
+"gmb-2026-604739",
+"gmb-2026-604750",
 "gmb-2026-60477",
+"gmb-2026-604794",
+"gmb-2026-604818",
 "gmb-2026-60483",
+"gmb-2026-604849",
+"gmb-2026-604854",
 "gmb-2026-60491",
+"gmb-2026-604941",
+"gmb-2026-604945",
+"gmb-2026-604948",
+"gmb-2026-604980",
+"gmb-2026-604997",
+"gmb-2026-605038",
+"gmb-2026-605154",
 "gmb-2026-60534",
 "gmb-2026-60537",
 "gmb-2026-60545",
@@ -185120,6 +185608,7 @@
 "gmb-2026-60797",
 "gmb-2026-60808",
 "gmb-2026-60810",
+"gmb-2026-608550",
 "gmb-2026-6086",
 "gmb-2026-60860",
 "gmb-2026-60871",
